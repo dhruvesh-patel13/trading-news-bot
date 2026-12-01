@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Weekly earnings bot: posts the week's big earnings reports to a Discord channel.
 
-Runs Sunday evening on GitHub Actions and covers Monday to Friday. Run by hand on a
-weekday and it covers today to Friday. Data: Nasdaq's free earnings calendar.
+Runs Sunday evening on GitHub Actions and posts next week's board (Monday to Friday) as
+one image. Run by hand on a weekday and it posts the current week. Data: Nasdaq's free
+earnings calendar. If the image can't be drawn, it posts a text list instead.
 
 Test without posting:   python3 earnings_bot.py --dry-run   (also saves earnings_preview.png)
 """
@@ -14,11 +15,12 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from bot_utils import embed_size, fetch, post_discord, post_discord_file
-from earnings_card import render_card
+from earnings_card import render_board
 
 # ---------------- Settings you can change ----------------
-MIN_MARKET_CAP = 10e9   # only companies worth $10B or more
-MAX_PER_DAY = 12        # biggest names shown per day
+MIN_MARKET_CAP = 1e9    # only companies worth $1B or more
+PER_SESSION = 10        # most companies shown per slot (before open / after close) per day
+TEXT_PER_DAY = 12       # lines per day in the text backup
 BOT_NAME = "Earnings Calendar"
 COLOR = 0x9B59B6
 # ----------------------------------------------------------
@@ -57,13 +59,13 @@ def short_name(name):
     name = re.sub(r"\s*\(the\)\s*$", "", (name or "").strip(), flags=re.I)
     for _ in range(3):
         name = SUFFIX.sub("", name).strip()
-    return name if len(name) <= 26 else name[:25].rstrip() + "…"
+    return name if len(name) <= 34 else name[:33].rstrip() + "…"
 
 
 def week_days(today):
-    """Sat/Sun -> next Mon..Fri. Weekday -> today..Fri."""
-    start = today + timedelta(days=7 - today.weekday()) if today.weekday() >= 5 else today
-    return [start + timedelta(days=i) for i in range(5 - start.weekday())]
+    """Sat/Sun -> next Mon..Fri. Weekday -> this week's Mon..Fri."""
+    monday = today + timedelta(days=7 - today.weekday()) if today.weekday() >= 5 else today - timedelta(days=today.weekday())
+    return [monday + timedelta(days=i) for i in range(5)]
 
 
 def day_reports(day):
@@ -73,6 +75,25 @@ def day_reports(day):
         r["cap"] = money(r.get("marketCap"))
     rows.sort(key=lambda r: r["cap"], reverse=True)
     return rows
+
+
+def split_sessions(rows):
+    """Big companies only, one per company, split into before open / after close (biggest first)."""
+    big, names = [], set()
+    for r in rows:  # skip a second share class of the same company (BF.A / BF.B)
+        n = short_name(r.get("name")).lower()
+        if r["cap"] >= MIN_MARKET_CAP and n not in names:
+            names.add(n)
+            big.append(r)
+    bmo = [r for r in big if r.get("time") == "time-pre-market"]
+    amc = [r for r in big if r.get("time") == "time-after-hours"]
+    for r in big:  # no time given: tag it and put it in the shorter slot
+        if r.get("time") not in ("time-pre-market", "time-after-hours"):
+            r["tba"] = True
+            (bmo if len(bmo) <= len(amc) else amc).append(r)
+    bmo.sort(key=lambda r: r["cap"], reverse=True)
+    amc.sort(key=lambda r: r["cap"], reverse=True)
+    return bmo[:PER_SESSION], amc[:PER_SESSION]
 
 
 def line(r):
@@ -90,7 +111,7 @@ def main():
         sys.exit("Missing DISCORD_EARNINGS_WEBHOOK_URL. Add it as a GitHub secret.")
 
     days = week_days(datetime.now(EASTERN).date())
-    embeds, biggest, failed, card_days, card_extra = [], [], 0, [], []
+    board, embeds, shown_all, failed, total = [], [], [], 0, 0
     for day in days:
         title = day.strftime("%A, %b ") + str(day.day)
         try:
@@ -98,57 +119,40 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"! {day} failed: {e}", file=sys.stderr)
             failed += 1
-            card_days.append((day, []))
-            card_extra.append(0)
+            board.append((day, [], [], 0))
             embeds.append({"title": title, "description": "Couldn't load this day. Check nasdaq.com/market-activity/earnings.", "color": COLOR})
             continue
-        big, names = [], set()
-        for r in rows:  # skip a second share class of the same company (BF.A / BF.B)
-            n = short_name(r.get("name")).lower()
-            if r["cap"] >= MIN_MARKET_CAP and n not in names:
-                names.add(n)
-                big.append(r)
-        shown = big[:MAX_PER_DAY]
-        biggest += shown
-        embed = {
-            "title": title,
-            "description": "\n".join(line(r) for r in shown) or "No big reports.",
-            "color": COLOR,
-        }
+        total += len(rows)
+        bmo, amc = split_sessions(rows)
+        shown = bmo + amc
+        shown_all += shown
         extra = len(rows) - len(shown)
-        card_days.append((day, shown))
-        card_extra.append(extra)
-        if extra > 0:
-            embed["footer"] = {"text": f"+{extra} smaller or extra companies also report"}
+        board.append((day, bmo, amc, extra))
+        top = sorted(shown, key=lambda r: r["cap"], reverse=True)[:TEXT_PER_DAY]
+        embed = {"title": title, "description": "\n".join(line(r) for r in top) or "No big reports.", "color": COLOR}
+        if len(rows) > len(top):
+            embed["footer"] = {"text": f"+{len(rows) - len(top)} more companies also report"}
         embeds.append(embed)
 
     if failed == len(days):
         sys.exit("Nasdaq's earnings calendar didn't load for any day.")
 
-    first, last = days[0], days[-1]
-    span = f"{first.strftime('%b')} {first.day}" + (f" – {last.strftime('%b')} {last.day}" if last != first else "")
-    top = sorted(biggest, key=lambda r: r["cap"], reverse=True)[:6]
-    header = (
-        f"📅 **Earnings this week · {span}**\n"
-        f"Companies worth $10B+. 🌅 = before the open, 🌙 = after the close (Eastern)."
-    )
-    if top:
-        header += "\n**Biggest:** " + ", ".join(r["symbol"] for r in top)
-    image_text = f"📅 **Earnings this week · {span}**"
-    if top:
-        image_text += "\n**Biggest:** " + ", ".join(f"`{r['symbol']}`" for r in top)
-    year = last.year
+    monday, friday = days[0], days[-1]
+    span = f"{monday.strftime('%b')} {monday.day} – {friday.strftime('%b')} {friday.day}"
+    top = sorted(shown_all, key=lambda r: r["cap"], reverse=True)[:6]
+    tickers = ", ".join(f"`{r['symbol']}`" for r in top)
+    image_text = f"📅 **Earnings this week · {span}**" + (f"\n**Biggest:** {tickers}" if top else "")
+    subtitle = (f"<b>{total}</b> companies report this week<br>"
+                f"Showing the biggest (worth ${MIN_MARKET_CAP / 1e9:.0f}B+), up to {PER_SESSION} per slot")
     image_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "earnings_preview.png")
-    has_image = render_card(card_days, f"{span}, {year}", image_path, short_name, card_extra)
+    week_label = f"Week of {monday.strftime('%B')} {monday.day}, {monday.year}"
+    has_image = render_board(board, week_label, subtitle, image_path, short_name)
 
     if dry_run:
-        print(f"Image: {image_path if has_image else 'FAILED (would post text instead)'}\n")
-        print(header + "\n")
-        for e in embeds:
-            print(f"== {e['title']} ==\n{e['description']}")
-            if e.get("footer"):
-                print(f"   ({e['footer']['text']})")
-            print()
+        print(f"Image: {image_path if has_image else 'FAILED (would post text instead)'}")
+        print(image_text)
+        for day, bmo, amc, extra in board:
+            print(f"  {day:%a}: before {[r['symbol'] for r in bmo]} | after {[r['symbol'] for r in amc]} | +{extra}")
         return
 
     if has_image:
@@ -157,7 +161,9 @@ def main():
         print(f"Posted earnings image for {span}.")
         return
 
-    # Backup if the image couldn't be drawn. Discord allows 10 embeds and ~6,000 embed characters per message, so split if needed.
+    # Backup if the image couldn't be drawn. Discord allows 10 embeds and ~6,000 embed characters per message.
+    header = f"📅 **Earnings this week · {span}**\n🌅 = before the open, 🌙 = after the close (Eastern)."
+
     def send(content, batch):
         payload = {"username": BOT_NAME, "embeds": batch}
         if content:
@@ -172,7 +178,7 @@ def main():
         batch.append(e)
         size += embed_size(e)
     send(content, batch)
-    print(f"Posted earnings for {span}.")
+    print(f"Posted earnings text for {span}.")
 
 
 if __name__ == "__main__":
