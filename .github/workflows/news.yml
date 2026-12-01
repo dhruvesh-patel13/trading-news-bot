@@ -1,7 +1,7 @@
 name: Market news
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes (GitHub can run a few minutes late)
+    - cron: "7,22,37,52 * * * *"   # every 15 minutes, off the busy :00/:15 marks (GitHub can run a few minutes late)
   workflow_dispatch:          # lets you run it by hand from the Actions tab
 permissions:
   contents: write             # needed to save seen.json
