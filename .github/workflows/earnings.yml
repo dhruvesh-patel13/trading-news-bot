@@ -1,0 +1,15 @@
+name: Weekly earnings
+on:
+  schedule:
+    - cron: "0 23 * * 0"     # Sunday 6 PM Eastern (7 PM in summer)
+  workflow_dispatch:
+jobs:
+  earnings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post this week's earnings
+        env:
+          DISCORD_EARNINGS_WEBHOOK_URL: ${{ secrets.DISCORD_EARNINGS_WEBHOOK_URL }}
+        run: python3 earnings_bot.py
