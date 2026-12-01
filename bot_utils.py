@@ -3,6 +3,7 @@ import json
 import time
 import urllib.error
 import urllib.request
+import uuid
 
 BROWSER_UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -26,16 +27,32 @@ def fetch(url, headers=None, timeout=20, tries=2):
     raise last
 
 
+def post_discord_file(webhook, payload, filename, data, mime="image/png"):
+    """Send a message with one attached file (e.g. a PNG) to a Discord webhook."""
+    boundary = "----tradingnewsbot" + uuid.uuid4().hex
+    b = boundary.encode()
+    body = (
+        b"--" + b + b'\r\nContent-Disposition: form-data; name="payload_json"\r\n'
+        b"Content-Type: application/json\r\n\r\n" + json.dumps(payload).encode() + b"\r\n"
+        b"--" + b + f'\r\nContent-Disposition: form-data; name="files[0]"; filename="{filename}"\r\n'.encode()
+        + f"Content-Type: {mime}\r\n\r\n".encode() + data + b"\r\n--" + b + b"--\r\n"
+    )
+    _send(webhook, body, f"multipart/form-data; boundary={boundary}")
+
+
 def post_discord(webhook, payload):
     """Send one message to a Discord webhook. Waits and retries if rate limited."""
-    body = json.dumps(payload).encode()
+    _send(webhook, json.dumps(payload).encode(), "application/json")
+
+
+def _send(webhook, body, content_type):
     for _ in range(4):
         req = urllib.request.Request(
             webhook,
             data=body,
             method="POST",
             headers={
-                "Content-Type": "application/json",
+                "Content-Type": content_type,
                 # Discord blocks requests without a normal-looking user agent.
                 "User-Agent": "DiscordBot (trading-news-bot, 1.0)",
             },

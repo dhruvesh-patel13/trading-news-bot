@@ -4,7 +4,7 @@
 Runs Sunday evening on GitHub Actions and covers Monday to Friday. Run by hand on a
 weekday and it covers today to Friday. Data: Nasdaq's free earnings calendar.
 
-Test without posting:   python3 earnings_bot.py --dry-run
+Test without posting:   python3 earnings_bot.py --dry-run   (also saves earnings_preview.png)
 """
 import json
 import os
@@ -13,7 +13,8 @@ import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from bot_utils import embed_size, fetch, post_discord
+from bot_utils import embed_size, fetch, post_discord, post_discord_file
+from earnings_card import render_card
 
 # ---------------- Settings you can change ----------------
 MIN_MARKET_CAP = 10e9   # only companies worth $10B or more
@@ -89,7 +90,7 @@ def main():
         sys.exit("Missing DISCORD_EARNINGS_WEBHOOK_URL. Add it as a GitHub secret.")
 
     days = week_days(datetime.now(EASTERN).date())
-    embeds, biggest, failed = [], [], 0
+    embeds, biggest, failed, card_days, card_extra = [], [], 0, [], []
     for day in days:
         title = day.strftime("%A, %b ") + str(day.day)
         try:
@@ -97,6 +98,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"! {day} failed: {e}", file=sys.stderr)
             failed += 1
+            card_days.append((day, []))
+            card_extra.append(0)
             embeds.append({"title": title, "description": "Couldn't load this day. Check nasdaq.com/market-activity/earnings.", "color": COLOR})
             continue
         big, names = [], set()
@@ -113,6 +116,8 @@ def main():
             "color": COLOR,
         }
         extra = len(rows) - len(shown)
+        card_days.append((day, shown))
+        card_extra.append(extra)
         if extra > 0:
             embed["footer"] = {"text": f"+{extra} smaller or extra companies also report"}
         embeds.append(embed)
@@ -129,8 +134,15 @@ def main():
     )
     if top:
         header += "\n**Biggest:** " + ", ".join(r["symbol"] for r in top)
+    image_text = f"📅 **Earnings this week · {span}**"
+    if top:
+        image_text += "\n**Biggest:** " + ", ".join(f"`{r['symbol']}`" for r in top)
+    year = last.year
+    image_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "earnings_preview.png")
+    has_image = render_card(card_days, f"{span}, {year}", image_path, short_name, card_extra)
 
     if dry_run:
+        print(f"Image: {image_path if has_image else 'FAILED (would post text instead)'}\n")
         print(header + "\n")
         for e in embeds:
             print(f"== {e['title']} ==\n{e['description']}")
@@ -139,7 +151,13 @@ def main():
             print()
         return
 
-    # Discord allows 10 embeds and ~6,000 embed characters per message, so split if needed.
+    if has_image:
+        with open(image_path, "rb") as f:
+            post_discord_file(webhook, {"username": BOT_NAME, "content": image_text}, "earnings.png", f.read())
+        print(f"Posted earnings image for {span}.")
+        return
+
+    # Backup if the image couldn't be drawn. Discord allows 10 embeds and ~6,000 embed characters per message, so split if needed.
     def send(content, batch):
         payload = {"username": BOT_NAME, "embeds": batch}
         if content:
