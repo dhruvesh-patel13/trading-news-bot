@@ -5,7 +5,7 @@
 - Weekdays after 4:10 PM Eastern: the market recap, once a day (skipped on market holidays).
 - Sunday after 6 PM Eastern (or Monday before 9:30 AM if missed): earnings board + economic calendar, once a week.
 
-Run one thing by hand:  python3 run_all.py news | recap | weekly
+Run one thing by hand:  python3 run_all.py news | recap | weekly | earnings | econ
 """
 import json
 import os
@@ -50,8 +50,10 @@ def main():
         monday = (now + timedelta(days=1)).date().isoformat()
     elif now.weekday() == 0 and (now.hour, now.minute) < (9, 30):
         monday = today
-    if task == "weekly" or (task == "auto" and monday and state.get("weekly") != monday):
-        earnings, econ = run("earnings_bot.py"), run("econ_bot.py")
+    weekly = task == "weekly" or (task == "auto" and monday and state.get("weekly") != monday)
+    if weekly or task in ("earnings", "econ"):
+        earnings = run("earnings_bot.py") if task != "econ" else True
+        econ = run("econ_bot.py") if task != "earnings" else True
         ok &= earnings and econ
         if earnings and econ and task == "auto":
             state["weekly"] = monday

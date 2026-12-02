@@ -7,7 +7,7 @@ on:
       task:
         description: What to run
         type: choice
-        options: [auto, news, recap, weekly]
+        options: [auto, news, recap, weekly, earnings, econ]
         default: auto
 permissions:
   contents: write                   # save seen.json / state.json
