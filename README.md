@@ -11,6 +11,9 @@ Images are HTML drawn by headless Chrome (`render.py`). Logos: financialmodeling
 ## Secrets (repo Settings → Secrets and variables → Actions)
 - `DISCORD_WEBHOOK_URL`: news channel · `DISCORD_EARNINGS_WEBHOOK_URL`: earnings channel
 
+## Backup timer (Mac)
+`mac_backup.sh` (installed at ~/Library/Scripts/trading-bot-backup.sh, run by launchd `com.virux.trading-bot-backup` every 15 min while the Mac is awake): if GitHub hasn't run the bot in 25+ minutes, it starts a run. Log: ~/Library/Logs/trading-bot-backup.log. Turn off: `launchctl bootout gui/$(id -u)/com.virux.trading-bot-backup`.
+
 ## Run by hand
 Actions tab → Trading bot → Run workflow → pick news / recap / weekly.
 Test locally without posting: `python3 recap_bot.py --dry-run` (also earnings_bot.py, econ_bot.py, news_bot.py).
