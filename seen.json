@@ -71,6 +71,7 @@
 "108561568": 1796148396.14731,
 "108561584": 1796230440.724676,
 "108561635": 1796230440.724676,
+"108561742": 1796234545.171015,
 "108561777": 1796230440.724676,
 "108561885": 1796230440.724676,
 "108561937": 1796230440.724676,
@@ -179,6 +180,7 @@
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts": 1796148396.14731,
 "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026": 1796230440.724676,
 "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms": 1796148396.14731,
+"https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange": 1796234545.171015,
 "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt": 1796148396.14731,
 "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack": 1796148396.14731,
 "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s": 1796230440.724676,
@@ -242,6 +244,10 @@
 [
 1796232738.976902,
 "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
+],
+[
+1796234545.171015,
+"Frozen USD1 from Binance hack returned to exchange"
 ]
 ]
 }
