@@ -1,14 +1,16 @@
-# Trading news bot
+# Trading bot
 
-Two Discord posters that run free on GitHub Actions:
+Posts to the Virux Discord, free on GitHub Actions. `run_all.py` runs every 15 minutes and decides what's due:
 
-- **news_bot.py**: every 15 minutes, posts big stock, crypto and forex headlines (max 4 per run) to the news channel.
-- **earnings_bot.py**: every Sunday at 6 PM Eastern, posts next week's earnings board (Mon–Fri, before open / after close, companies worth $1B+, up to 10 per slot) to the earnings channel as one image (drawn by earnings_card.py with headless Chrome, logos from financialmodelingprep.com). Falls back to a text list if the image fails.
+- **News** (`news_bot.py`): big stock, crypto and forex headlines, each once (max 4 per run) → #market-news.
+- **Market recap** (`recap_bot.py`): weekdays after 4:10 PM Eastern, one image with index/gold/oil/crypto moves, sparklines, Nasdaq-100 top gainers and losers, crypto Fear & Greed → #market-news.
+- **Weekly board** (Sunday 6 PM Eastern): earnings board (`earnings_bot.py` + `earnings_card.py`) and economic calendar (`econ_bot.py`) → #earnings.
+
+Images are HTML drawn by headless Chrome (`render.py`). Logos: financialmodelingprep.com. Data: Nasdaq, CoinGecko, alternative.me, ForexFactory.
 
 ## Secrets (repo Settings → Secrets and variables → Actions)
-- `DISCORD_WEBHOOK_URL`: webhook for the news channel
-- `DISCORD_EARNINGS_WEBHOOK_URL`: webhook for the earnings channel
+- `DISCORD_WEBHOOK_URL`: news channel · `DISCORD_EARNINGS_WEBHOOK_URL`: earnings channel
 
-## Change things
-Settings sit at the top of each script (feeds, keywords, how many per run, market-cap cutoff).
-Test without posting: `python3 news_bot.py --dry-run --hours 24` or `python3 earnings_bot.py --dry-run` (saves earnings_preview.png).
+## Run by hand
+Actions tab → Trading bot → Run workflow → pick news / recap / weekly.
+Test locally without posting: `python3 recap_bot.py --dry-run` (also earnings_bot.py, econ_bot.py, news_bot.py).

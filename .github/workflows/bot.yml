@@ -1,0 +1,33 @@
+name: Trading bot
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # every 15 min, off the busy :00/:15 marks
+  workflow_dispatch:                # run by hand from the Actions tab (or the Mac backup timer)
+    inputs:
+      task:
+        description: What to run
+        type: choice
+        options: [auto, news, recap, weekly]
+        default: auto
+permissions:
+  contents: write                   # save seen.json / state.json
+concurrency:
+  group: trading-bot
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post what's due
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_EARNINGS_WEBHOOK_URL: ${{ secrets.DISCORD_EARNINGS_WEBHOOK_URL }}
+        run: python3 run_all.py "${{ inputs.task || 'auto' }}"
+      - name: Remember what was posted
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in seen.json state.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || { git commit -q -m "Update bot state" && git pull -q --rebase && git push -q; }
