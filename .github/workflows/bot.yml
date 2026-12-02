@@ -7,10 +7,10 @@ on:
       task:
         description: What to run
         type: choice
-        options: [auto, news, recap, weekly, earnings, econ]
+        options: [auto, news, reactions, recap, weekly, earnings, econ]
         default: auto
 permissions:
-  contents: write                   # save seen.json / state.json
+  contents: write                   # save seen.json / state.json / reactions.json
 concurrency:
   group: trading-bot
 jobs:
@@ -29,5 +29,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in seen.json state.json; do [ -f "$f" ] && git add "$f"; done
+          for f in seen.json state.json reactions.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || { git commit -q -m "Update bot state" && git pull -q --rebase && git push -q; }

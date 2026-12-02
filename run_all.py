@@ -2,10 +2,11 @@
 """Runs every 15 minutes and decides what to post.
 
 - Always: news (big headlines, each posted once).
+- Always: earnings reactions (beat/miss + stock move once a big company reports; the script checks the hours).
 - Weekdays after 4:10 PM Eastern: the market recap, once a day (skipped on market holidays).
 - Sunday after 6 PM Eastern (or Monday before 9:30 AM if missed): earnings board + economic calendar, once a week.
 
-Run one thing by hand:  python3 run_all.py news | recap | weekly | earnings | econ
+Run one thing by hand:  python3 run_all.py news | reactions | recap | weekly | earnings | econ
 """
 import json
 import os
@@ -37,6 +38,9 @@ def main():
 
     if task in ("auto", "news"):
         ok &= run("news_bot.py")
+
+    if task in ("auto", "reactions"):
+        ok &= run("reactions_bot.py")
 
     recap_due = now.weekday() < 5 and (now.hour, now.minute) >= (16, 10) and state.get("recap") != today
     if task == "recap" or (task == "auto" and recap_due):
