@@ -162,8 +162,10 @@
 "108563482": 1796315948.784838,
 "108563487": 1796312330.96437,
 "108563531": 1796315948.784838,
+"108563554": 1796323175.73829,
 "108563557": 1796315948.784838,
 "108563563": 1796315948.784838,
+"108563752": 1796323175.73829,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
 "1828428e-2f3e-4a56-9143-bcd4ae934e5e": 1796148396.14731,
 "1ad1316d-6367-47ae-9d86-326709af2926": 1796294071.847588,
@@ -171,6 +173,7 @@
 "22951bb4-4b10-4550-a19e-c4b10b278ea6": 1796230440.724676,
 "23da52c1-26f6-4e78-8bde-eb1176dc9ae1": 1796230440.724676,
 "299264e3-b7e0-4d3e-99f2-1379c704b4e0": 1796148396.14731,
+"2a94ba9e-32d6-4c83-ac05-4156c3970bec": 1796323175.73829,
 "2bbf5bd9-864a-40e9-848b-052929fca707": 1796232738.976902,
 "30c559f2-540a-41d9-8d66-93e48261215e": 1796230440.724676,
 "312ad28a-5a20-43f0-85e7-b4c8e86acb3e": 1796230440.724676,
@@ -291,6 +294,7 @@
 "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029": 1796239838.234995,
 "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal": 1796148396.14731,
 "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales": 1796148396.14731,
+"https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12": 1796323175.73829,
 "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time": 1796148396.14731,
 "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96": 1796230440.724676,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796148396.14731,
@@ -371,6 +375,10 @@
 [
 1796312330.96437,
 "Gold jumps 2% as bitcoin slides on latest encryption panic"
+],
+[
+1796323175.73829,
+"Trump Media reveals Bitcoin loan terms as sell-off pressures collateral"
 ]
 ]
 }
