@@ -119,6 +119,7 @@
 "108562882": 1796257875.709753,
 "108563049": 1796257875.709753,
 "108563059": 1796263336.576045,
+"108563060": 1796266949.062628,
 "108563075": 1796265145.925246,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
 "1828428e-2f3e-4a56-9143-bcd4ae934e5e": 1796148396.14731,
@@ -252,6 +253,7 @@
 "https://investinglive.com/news/japan-services-pmi-hits-six-month-low-as-business-confidence-takes-another-hit/": 1796261530.455759,
 "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/": 1796148396.14731,
 "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/": 1796148396.14731,
+"https://investinglive.com/news/just-one-more-hurdle-before-markets-face-the-us-jobs-report/": 1796266949.062628,
 "https://investinglive.com/news/november-canada-s-p-global-pmi-50-1-vs-49-6-prior/": 1796148396.14731,
 "https://investinglive.com/news/november-usa-final-s-p-global-pmi-53-8-vs-54-5-prelim/": 1796148396.14731,
 "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/": 1796230440.724676,
@@ -283,6 +285,10 @@
 [
 1796234545.171015,
 "Frozen USD1 from Binance hack returned to exchange"
+],
+[
+1796266949.062628,
+"Just one more hurdle before markets face the US jobs report"
 ]
 ]
 }
