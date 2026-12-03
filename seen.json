@@ -108,6 +108,7 @@
 "108562552": 1796239838.234995,
 "108562560": 1796249378.239521,
 "108562583": 1796312330.96437,
+"108562584": 1796317760.719491,
 "108562592": 1796294071.847588,
 "108562605": 1796249378.239521,
 "108562613": 1796230440.724676,
@@ -183,6 +184,7 @@
 "482545da-5079-4ee6-94d2-4322f8251ee9": 1796312330.96437,
 "4b067bfb-6acb-4f6d-aca0-d33e41bea690": 1796302753.234454,
 "4b2e31b7-8124-41a7-80bd-31cf71cabbc0": 1796148396.14731,
+"4b577fc8-cf24-440e-b313-64d118d47b4c": 1796317760.719491,
 "4f93ac81-c7a0-40d8-bae6-918782858d25": 1796230440.724676,
 "530602e9-9acf-4b93-a3b6-6271fce14684": 1796148396.14731,
 "5be3a98f-7a97-4691-9e98-542eaf633364": 1796148396.14731,
@@ -235,6 +237,7 @@
 "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung": 1796230440.724676,
 "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack": 1796290461.560025,
 "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan": 1796148396.14731,
+"https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels": 1796317760.719491,
 "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk": 1796302753.234454,
 "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks": 1796232738.976902,
 "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100": 1796148396.14731,
@@ -343,14 +346,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-99/": 1796285047.344691
 },
 "titles": [
-[
-1796230440.724676,
-"EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
-],
-[
-1796230440.724676,
-"Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates"
-],
 [
 1796232738.976902,
 "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
