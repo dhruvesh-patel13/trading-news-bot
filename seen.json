@@ -33,6 +33,7 @@
 "108559888": 1796148396.14731,
 "108560010": 1796148396.14731,
 "108560303": 1796148396.14731,
+"108560362": 1796308510.847776,
 "108560381": 1796148396.14731,
 "108560394": 1796230440.724676,
 "108560437": 1796148396.14731,
@@ -101,6 +102,7 @@
 "108562491": 1796230440.724676,
 "108562492": 1796230440.724676,
 "108562515": 1796238035.552742,
+"108562525": 1796308510.847776,
 "108562528": 1796230440.724676,
 "108562541": 1796239838.234995,
 "108562552": 1796239838.234995,
@@ -123,6 +125,8 @@
 "108562837": 1796295875.714655,
 "108562880": 1796254781.775422,
 "108562882": 1796257875.709753,
+"108562884": 1796308510.847776,
+"108563003": 1796308510.847776,
 "108563005": 1796304557.27341,
 "108563012": 1796295875.714655,
 "108563046": 1796302753.234454,
@@ -145,6 +149,7 @@
 "108563248": 1796302753.234454,
 "108563262": 1796299484.480768,
 "108563265": 1796302753.234454,
+"108563358": 1796308510.847776,
 "108563364": 1796304557.27341,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
 "1828428e-2f3e-4a56-9143-bcd4ae934e5e": 1796148396.14731,
@@ -156,6 +161,7 @@
 "2bbf5bd9-864a-40e9-848b-052929fca707": 1796232738.976902,
 "30c559f2-540a-41d9-8d66-93e48261215e": 1796230440.724676,
 "312ad28a-5a20-43f0-85e7-b4c8e86acb3e": 1796230440.724676,
+"38e61466-8a52-44db-8eb9-b570460a0240": 1796308510.847776,
 "39787500-1b6e-417d-8bb4-a198141e083f": 1796277829.653924,
 "3d526ac7-6379-410b-95e4-84c1712fe2f6": 1796230440.724676,
 "3da58e06-bed6-4eb6-9b56-99934e48d248": 1796148396.14731,
@@ -168,6 +174,7 @@
 "4f93ac81-c7a0-40d8-bae6-918782858d25": 1796230440.724676,
 "530602e9-9acf-4b93-a3b6-6271fce14684": 1796148396.14731,
 "5be3a98f-7a97-4691-9e98-542eaf633364": 1796148396.14731,
+"630f05a1-b8a3-4a92-a6fb-c275068f6310": 1796308510.847776,
 "6537403a-f642-4519-9188-6b0b22cafbc6": 1796230440.724676,
 "68005213-d195-4904-bff5-0ac30abff026": 1796148396.14731,
 "68d31538-a3e3-4018-a609-51f7c3f58bf6": 1796230440.724676,
@@ -201,6 +208,7 @@
 "c7a67fb5-f549-4c49-bf48-542cbe1aa5dc": 1796230440.724676,
 "d0f4f440-36f9-4888-b8c0-1a81c5404fd2": 1796292266.166426,
 "e1f74e09-ea51-4307-9239-b8b93422bbbb": 1796297680.391678,
+"e7adb09d-fe3c-4d49-881c-487074d0a0b1": 1796308510.847776,
 "e7d3b770-db75-4a20-8a0f-05470aaaa538": 1796302753.234454,
 "e861e71b-0bf8-4196-9925-95644c026230": 1796148396.14731,
 "eb6ae456-fbdb-4345-8312-05dd63ec99c6": 1796148396.14731,
@@ -243,6 +251,7 @@
 "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center": 1796148396.14731,
 "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw": 1796148396.14731,
 "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage": 1796148396.14731,
+"https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning": 1796308510.847776,
 "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal": 1796230440.724676,
 "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto": 1796230440.724676,
 "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone": 1796148396.14731,
@@ -261,6 +270,7 @@
 "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns": 1796148396.14731,
 "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny": 1796230440.724676,
 "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt": 1796148396.14731,
+"https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis": 1796308510.847776,
 "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029": 1796239838.234995,
 "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal": 1796148396.14731,
 "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales": 1796148396.14731,
@@ -310,6 +320,7 @@
 "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/": 1796148396.14731,
 "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/": 1796148396.14731,
 "https://investinglive.com/news/us-november-adp-employment-76k-vs-80k-expected/": 1796230440.724676,
+"https://investinglive.com/news/us-weekly-initial-jobless-claims-k-vs-195k-expected/": 1796308510.847776,
 "https://investinglive.com/news/usd-jpy-on-intervention-watch-as-katayama-and-bessent-set-for-talks-today/": 1796261530.455759,
 "https://investinglive.com/news/what-are-the-main-events-for-today-96/": 1796148396.14731,
 "https://investinglive.com/news/what-are-the-main-events-for-today-97/": 1796148396.14731,
@@ -348,6 +359,10 @@
 [
 1796299484.480768,
 "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears"
+],
+[
+1796308510.847776,
+"Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027"
 ]
 ]
 }
