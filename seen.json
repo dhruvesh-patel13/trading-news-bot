@@ -78,6 +78,7 @@
 "108561632": 1796304557.27341,
 "108561635": 1796230440.724676,
 "108561742": 1796234545.171015,
+"108561770": 1796334564.30347,
 "108561777": 1796230440.724676,
 "108561884": 1796249378.239521,
 "108561885": 1796230440.724676,
@@ -162,12 +163,20 @@
 "108563433": 1796312330.96437,
 "108563482": 1796315948.784838,
 "108563487": 1796312330.96437,
+"108563500": 1796334564.30347,
 "108563531": 1796315948.784838,
 "108563554": 1796323175.73829,
 "108563557": 1796315948.784838,
 "108563563": 1796315948.784838,
 "108563751": 1796326779.850326,
 "108563752": 1796323175.73829,
+"108563825": 1796334564.30347,
+"108563829": 1796334564.30347,
+"108563939": 1796334564.30347,
+"108563946": 1796334564.30347,
+"108563963": 1796334564.30347,
+"108564002": 1796334564.30347,
+"108564056": 1796334564.30347,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
 "1828428e-2f3e-4a56-9143-bcd4ae934e5e": 1796148396.14731,
 "1ad1316d-6367-47ae-9d86-326709af2926": 1796294071.847588,
@@ -191,6 +200,7 @@
 "4b067bfb-6acb-4f6d-aca0-d33e41bea690": 1796302753.234454,
 "4b2e31b7-8124-41a7-80bd-31cf71cabbc0": 1796148396.14731,
 "4b577fc8-cf24-440e-b313-64d118d47b4c": 1796317760.719491,
+"4f6a2816-7afc-4dfe-98bf-8c57222011ba": 1796334564.30347,
 "4f93ac81-c7a0-40d8-bae6-918782858d25": 1796230440.724676,
 "530602e9-9acf-4b93-a3b6-6271fce14684": 1796148396.14731,
 "5be3a98f-7a97-4691-9e98-542eaf633364": 1796148396.14731,
@@ -270,6 +280,7 @@
 "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password": 1796148396.14731,
 "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts": 1796263336.576045,
 "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation": 1796230440.724676,
+"https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades": 1796334564.30347,
 "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center": 1796148396.14731,
 "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw": 1796148396.14731,
 "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage": 1796148396.14731,
@@ -291,6 +302,7 @@
 "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s": 1796230440.724676,
 "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs": 1796249378.239521,
 "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns": 1796148396.14731,
+"https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china": 1796334564.30347,
 "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny": 1796230440.724676,
 "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt": 1796148396.14731,
 "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis": 1796308510.847776,
@@ -345,6 +357,7 @@
 "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/": 1796230440.724676,
 "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/": 1796148396.14731,
 "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/": 1796148396.14731,
+"https://investinglive.com/news/trump-says-he-spoke-with-fed-chair-warsh-renews-criticism-over-inflation-yips/": 1796334564.30347,
 "https://investinglive.com/news/us-factory-orders-for-the-month-of-october-rise-by-a-greater-1-0-versus-0-4-estimate/": 1796312330.96437,
 "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/": 1796148396.14731,
 "https://investinglive.com/news/us-november-adp-employment-76k-vs-80k-expected/": 1796230440.724676,
@@ -387,6 +400,10 @@
 [
 1796324569.275894,
 "Crypto stocks plunge as cybersecurity shares rally on AI security fears"
+],
+[
+1796334564.30347,
+"Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto"
 ]
 ]
 }
