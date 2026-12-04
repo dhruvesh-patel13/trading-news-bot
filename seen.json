@@ -205,9 +205,12 @@
 "108564377": 1796385657.895911,
 "108564388": 1796387484.040478,
 "108564423": 1796387484.040478,
+"108564457": 1796392966.834078,
 "108564471": 1796389311.191804,
 "108564480": 1796391144.380319,
 "108564487": 1796391144.380319,
+"108564531": 1796392966.834078,
+"108564538": 1796392966.834078,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
 "1828428e-2f3e-4a56-9143-bcd4ae934e5e": 1796148396.14731,
 "1ad1316d-6367-47ae-9d86-326709af2926": 1796294071.847588,
@@ -337,6 +340,7 @@
 "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt": 1796148396.14731,
 "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy": 1796389311.191804,
 "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles": 1796378100.102523,
+"https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027": 1796392966.834078,
 "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack": 1796148396.14731,
 "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet": 1796241644.793582,
 "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales": 1796371228.153341,
@@ -364,6 +368,8 @@
 "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds": 1796148396.14731,
 "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years": 1796148396.14731,
 "https://investinglive.com/news/australia-q3-gdp-disappoints-as-growth-becomes-increasingly-uneven/": 1796230440.724676,
+"https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/": 1796392966.834078,
+"https://investinglive.com/news/canada-november-employment-change-23-9k-vs-20-0k-estimate-stronger-than-expected/": 1796392966.834078,
 "https://investinglive.com/news/canada-q3-gdp-2-2-vs-1-5-expected/": 1796148396.14731,
 "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/": 1796148396.14731,
 "https://investinglive.com/news/cyber-monday-trading-deals-2026-tradingview-bookmap-finviz-and-prop-firms/": 1796148396.14731,
@@ -396,6 +402,7 @@
 "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/": 1796148396.14731,
 "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/": 1796148396.14731,
 "https://investinglive.com/news/just-one-more-hurdle-before-markets-face-the-us-jobs-report/": 1796266949.062628,
+"https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/": 1796392966.834078,
 "https://investinglive.com/news/november-canada-s-p-global-pmi-50-1-vs-49-6-prior/": 1796148396.14731,
 "https://investinglive.com/news/november-usa-final-s-p-global-pmi-53-8-vs-54-5-prelim/": 1796148396.14731,
 "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/": 1796230440.724676,
@@ -411,6 +418,7 @@
 "https://investinglive.com/news/us-factory-orders-for-the-month-of-october-rise-by-a-greater-1-0-versus-0-4-estimate/": 1796312330.96437,
 "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/": 1796148396.14731,
 "https://investinglive.com/news/us-november-adp-employment-76k-vs-80k-expected/": 1796230440.724676,
+"https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/": 1796392966.834078,
 "https://investinglive.com/news/us-weekly-initial-jobless-claims-k-vs-195k-expected/": 1796308510.847776,
 "https://investinglive.com/news/usd-jpy-on-intervention-watch-as-katayama-and-bessent-set-for-talks-today/": 1796261530.455759,
 "https://investinglive.com/news/what-are-the-main-events-for-today-100/": 1796373025.730576,
@@ -460,6 +468,14 @@
 [
 1796391144.380319,
 "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%"
+],
+[
+1796392966.834078,
+"Locked and loaded for the November edition of non-farm payrolls"
+],
+[
+1796392966.834078,
+"US November non-farm payrolls -6K vs +90K expected"
 ]
 ]
 }
