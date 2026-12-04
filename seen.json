@@ -189,6 +189,8 @@
 "108564056": 1796334564.30347,
 "108564069": 1796341297.594178,
 "108564191": 1796346809.43131,
+"108564199": 1796391144.380319,
+"108564226": 1796391144.380319,
 "108564232": 1796346809.43131,
 "108564234": 1796354077.071064,
 "108564235": 1796350467.171614,
@@ -204,6 +206,8 @@
 "108564388": 1796387484.040478,
 "108564423": 1796387484.040478,
 "108564471": 1796389311.191804,
+"108564480": 1796391144.380319,
+"108564487": 1796391144.380319,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
 "1828428e-2f3e-4a56-9143-bcd4ae934e5e": 1796148396.14731,
 "1ad1316d-6367-47ae-9d86-326709af2926": 1796294071.847588,
@@ -308,6 +312,7 @@
 "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares": 1796254781.775422,
 "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns": 1796297680.391678,
 "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream": 1796148396.14731,
+"https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual": 1796391144.380319,
 "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report": 1796249378.239521,
 "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password": 1796148396.14731,
 "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts": 1796263336.576045,
@@ -380,6 +385,7 @@
 "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/": 1796148396.14731,
 "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/": 1796277829.653924,
 "https://investinglive.com/news/investinglive-european-news-wrap-bitcoin-tumbles-11-3-as-quantum-computing-fears-grow/": 1796304557.27341,
+"https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/": 1796391144.380319,
 "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/": 1796148396.14731,
 "https://investinglive.com/news/investinglive-european-news-wrap-swiss-cpi-matches-expectations-eurozone-unemployment-rises/": 1796230440.724676,
 "https://investinglive.com/news/investinglive-european-session-wrap-dollar-stands-firm-as-markets-eye-the-november-close/": 1796148396.14731,
@@ -450,6 +456,10 @@
 [
 1796385657.895911,
 "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan"
+],
+[
+1796391144.380319,
+"U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%"
 ]
 ]
 }
