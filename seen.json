@@ -179,6 +179,7 @@
 "108563554": 1796323175.73829,
 "108563557": 1796315948.784838,
 "108563563": 1796315948.784838,
+"108563692": 1796422011.743727,
 "108563734": 1796343112.437693,
 "108563751": 1796326779.850326,
 "108563752": 1796323175.73829,
@@ -205,6 +206,7 @@
 "108564234": 1796354077.071064,
 "108564235": 1796350467.171614,
 "108564237": 1796364001.290296,
+"108564257": 1796422011.743727,
 "108564259": 1796348630.328525,
 "108564262": 1796360392.575982,
 "108564287": 1796369414.578733,
@@ -242,6 +244,7 @@
 "108564830": 1796418523.271532,
 "108564831": 1796414624.974354,
 "108564871": 1796414624.974354,
+"108564886": 1796422011.743727,
 "108564887": 1796418523.271532,
 "108564921": 1796418523.271532,
 "18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
@@ -347,6 +350,7 @@
 "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers": 1796230440.724676,
 "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack": 1796148396.14731,
 "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs": 1796148396.14731,
+"https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords": 1796422011.743727,
 "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses": 1796416432.807742,
 "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares": 1796254781.775422,
 "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns": 1796297680.391678,
@@ -370,6 +374,7 @@
 "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock": 1796369414.578733,
 "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival": 1796277829.653924,
 "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date": 1796230440.724676,
+"https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution": 1796422011.743727,
 "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95": 1796230440.724676,
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts": 1796148396.14731,
 "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026": 1796230440.724676,
@@ -471,10 +476,6 @@
 "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/": 1796387484.040478
 },
 "titles": [
-[
-1796334564.30347,
-"Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto"
-],
 [
 1796339479.980043,
 "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express"
