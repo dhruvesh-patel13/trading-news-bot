@@ -130,6 +130,7 @@
 "108562792": 1796243449.215588,
 "108562820": 1796259717.656954,
 "108562837": 1796295875.714655,
+"108562865": 1796382046.570213,
 "108562880": 1796254781.775422,
 "108562882": 1796257875.709753,
 "108562884": 1796308510.847776,
@@ -405,14 +406,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-99/": 1796285047.344691
 },
 "titles": [
-[
-1796294071.847588,
-"Bitcoin plunges 10% as quantum security worries grow"
-],
-[
-1796294071.847588,
-"U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000"
-],
 [
 1796299484.480768,
 "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears"
