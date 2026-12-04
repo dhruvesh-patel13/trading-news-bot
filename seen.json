@@ -237,6 +237,7 @@
 "108564705": 1796410564.004252,
 "108564733": 1796410564.004252,
 "108564738": 1796406192.952682,
+"108564776": 1796416432.807742,
 "108564823": 1796414624.974354,
 "108564831": 1796414624.974354,
 "108564871": 1796414624.974354,
@@ -342,6 +343,7 @@
 "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers": 1796230440.724676,
 "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack": 1796148396.14731,
 "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs": 1796148396.14731,
+"https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses": 1796416432.807742,
 "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares": 1796254781.775422,
 "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns": 1796297680.391678,
 "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream": 1796148396.14731,
@@ -495,6 +497,10 @@
 [
 1796392966.834078,
 "US November non-farm payrolls -6K vs +90K expected"
+],
+[
+1796416432.807742,
+"Bitcoin exchange inflows reach highest level since FTX collapse"
 ]
 ]
 }
