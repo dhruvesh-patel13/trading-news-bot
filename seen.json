@@ -29,7 +29,6 @@
 "108560661": 1796486568.381978,
 "108560801": 1796513556.849993,
 "108560946": 1796319561.02813,
-"108561006": 1796241644.793582,
 "108561260": 1796496928.56413,
 "108561282": 1796257875.709753,
 "108561297": 1796496928.56413,
@@ -54,7 +53,6 @@
 "108562714": 1796249378.239521,
 "108562717": 1796249378.239521,
 "108562750": 1796473715.276849,
-"108562780": 1796241644.793582,
 "108562781": 1796299484.480768,
 "108562788": 1796243449.215588,
 "108562792": 1796243449.215588,
@@ -206,7 +204,7 @@
 "108565234": 1796560103.652412,
 "108565237": 1796560103.652412,
 "108565243": 1796579007.780281,
-"18126f96-23a4-4e55-8653-050844b108ff": 1796241644.793582,
+"108565246": 1796588040.272743,
 "1ad1316d-6367-47ae-9d86-326709af2926": 1796294071.847588,
 "2a94ba9e-32d6-4c83-ac05-4156c3970bec": 1796323175.73829,
 "38e61466-8a52-44db-8eb9-b570460a0240": 1796308510.847776,
@@ -232,7 +230,6 @@
 "WP-MKTW-0004179843": 1796496928.56413,
 "WP-MKTW-0004255367": 1796496928.56413,
 "a9860610-6fa8-4ab1-9ba6-f4eadfdf0b28": 1796314143.525297,
-"b218f7e9-99c3-4f65-80d7-87a0540b23ee": 1796241644.793582,
 "c45e54a8-4544-4fa8-b01b-d64955a07a2d": 1796276026.36855,
 "d0f4f440-36f9-4888-b8c0-1a81c5404fd2": 1796292266.166426,
 "e1f74e09-ea51-4307-9239-b8b93422bbbb": 1796297680.391678,
@@ -272,7 +269,6 @@
 "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles": 1796378100.102523,
 "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027": 1796392966.834078,
 "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters": 1796560103.652412,
-"https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet": 1796241644.793582,
 "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales": 1796371228.153341,
 "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs": 1796249378.239521,
 "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china": 1796334564.30347,
@@ -319,10 +315,5 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-99/": 1796285047.344691,
 "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/": 1796387484.040478
 },
-"titles": [
-[
-1796500540.979729,
-"Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress"
-]
-]
+"titles": []
 }
