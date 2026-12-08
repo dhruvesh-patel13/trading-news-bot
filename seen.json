@@ -6,6 +6,7 @@
 "108555800": 1796568844.364995,
 "108556523": 1796496928.56413,
 "108557205": 1796496928.56413,
+"108557361": 1796751169.516881,
 "108557643": 1796496928.56413,
 "108557811": 1796496928.56413,
 "108558435": 1796496928.56413,
@@ -175,10 +176,12 @@
 "108566339": 1796744835.460355,
 "108566350": 1796744835.460355,
 "108566363": 1796744835.460355,
+"108566404": 1796751169.516881,
 "108566410": 1796745600.8592,
 "108566419": 1796744835.460355,
 "108566426": 1796744835.460355,
 "108566430": 1796747541.47166,
+"108566447": 1796751169.516881,
 "108566467": 1796749346.044787,
 "108566500": 1796749346.044787,
 "WP-MKTW-0003041256": 1796496928.56413,
@@ -194,7 +197,7 @@
 "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec": 1796418523.271532,
 "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest": 1796600381.070982,
 "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu": 1796744835.460355,
-"https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes": 1796404387.458795,
+"https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates": 1796751169.516881,
 "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears": 1796658362.815049,
 "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown": 1796704773.818954,
 "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week": 1796658362.815049,
@@ -300,6 +303,10 @@
 [
 1796744835.460355,
 "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi"
+],
+[
+1796751169.516881,
+"Battered in the AI sell-off: The data center buildout is only half the story for this stock"
 ]
 ]
 }
