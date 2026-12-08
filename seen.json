@@ -169,7 +169,9 @@
 "108566447": 1796751169.516881,
 "108566467": 1796749346.044787,
 "108566500": 1796749346.044787,
+"108566522": 1796766296.969672,
 "108566606": 1796754793.791085,
+"108566647": 1796766296.969672,
 "108566655": 1796759721.281533,
 "108566663": 1796759721.281533,
 "108566695": 1796761527.584243,
@@ -214,6 +216,7 @@
 "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push": 1796716813.77833,
 "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796704773.818954,
 "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters": 1796560103.652412,
+"https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens": 1796766296.969672,
 "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": 1796605810.900761,
 "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures": 1796704773.818954,
 "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat": 1796544228.133629,
@@ -243,6 +246,7 @@
 "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/": 1796658362.815049,
 "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/": 1796718649.23783,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/": 1796597679.456208,
+"https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/": 1796766296.969672,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/": 1796704773.818954,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/": 1796658362.815049,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/": 1796707652.66011,
@@ -294,6 +298,10 @@
 [
 1796751169.516881,
 "Battered in the AI sell-off: The data center buildout is only half the story for this stock"
+],
+[
+1796766296.969672,
+"Congress scrambles to avoid government shutdown looming days away"
 ]
 ]
 }
