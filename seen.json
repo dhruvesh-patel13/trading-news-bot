@@ -171,6 +171,7 @@
 "108565679": 1796704773.818954,
 "108565721": 1796704773.818954,
 "108565768": 1796704773.818954,
+"108565803": 1796714979.036807,
 "108565824": 1796704773.818954,
 "108565839": 1796704773.818954,
 "108565864": 1796704773.818954,
@@ -181,6 +182,7 @@
 "108566024": 1796704773.818954,
 "108566102": 1796707652.66011,
 "108566107": 1796713147.26974,
+"108566134": 1796714979.036807,
 "WP-MKTW-0003041256": 1796496928.56413,
 "WP-MKTW-0003055784": 1796496928.56413,
 "WP-MKTW-0003509216": 1796496928.56413,
@@ -241,6 +243,7 @@
 "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": 1796568844.364995,
 "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/": 1796392966.834078,
 "https://investinglive.com/news/canada-november-employment-change-23-9k-vs-20-0k-estimate-stronger-than-expected/": 1796392966.834078,
+"https://investinglive.com/news/china-s-export-machine-is-still-humming-so-what-of-the-us-trade-war/": 1796714979.036807,
 "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/": 1796704773.818954,
 "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/": 1796658362.815049,
 "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/": 1796658362.815049,
@@ -249,6 +252,7 @@
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/": 1796704773.818954,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/": 1796658362.815049,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/": 1796707652.66011,
+"https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/": 1796714979.036807,
 "https://investinglive.com/news/investinglive-european-markets-wrap-dollar-retreats-but-equities-find-little-comfort/": 1796658362.815049,
 "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/": 1796391144.380319,
 "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/": 1796704773.818954,
@@ -280,6 +284,10 @@
 [
 1796704773.818954,
 "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates"
+],
+[
+1796714979.036807,
+"China's export machine is still humming, so what of the US trade war?"
 ]
 ]
 }
