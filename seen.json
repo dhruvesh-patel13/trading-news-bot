@@ -69,8 +69,6 @@
 "108564942": 1796704773.818954,
 "108564964": 1796500540.979729,
 "108564976": 1796658362.815049,
-"108564985": 1796429515.719135,
-"108565060": 1796423816.135958,
 "108565184": 1796486568.381978,
 "108565188": 1796460187.571752,
 "108565190": 1796460187.571752,
@@ -93,6 +91,7 @@
 "108565255": 1796594064.925447,
 "108565265": 1796658362.815049,
 "108565272": 1796597679.456208,
+"108565275": 1796780818.970561,
 "108565285": 1796617197.503435,
 "108565286": 1796617197.503435,
 "108565287": 1796617197.503435,
@@ -151,6 +150,7 @@
 "108566145": 1796724151.951343,
 "108566177": 1796724151.951343,
 "108566209": 1796744835.460355,
+"108566222": 1796780818.970561,
 "108566298": 1796744835.460355,
 "108566317": 1796744835.460355,
 "108566330": 1796744835.460355,
@@ -171,8 +171,12 @@
 "108566647": 1796766296.969672,
 "108566655": 1796759721.281533,
 "108566663": 1796759721.281533,
+"108566675": 1796780818.970561,
 "108566695": 1796761527.584243,
 "108566721": 1796764492.205369,
+"108566783": 1796780818.970561,
+"108566829": 1796780818.970561,
+"108566885": 1796780818.970561,
 "WP-MKTW-0003041256": 1796496928.56413,
 "WP-MKTW-0003055784": 1796496928.56413,
 "WP-MKTW-0003509216": 1796496928.56413,
@@ -202,12 +206,14 @@
 "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto": 1796658362.815049,
 "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud": 1796466501.539963,
 "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade": 1796711323.741454,
+"https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research": 1796780818.970561,
 "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi": 1796744835.460355,
 "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": 1796602188.50907,
 "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption": 1796704773.818954,
 "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors": 1796727820.135188,
 "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes": 1796744835.460355,
 "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package": 1796744835.460355,
+"https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy": 1796780818.970561,
 "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push": 1796716813.77833,
 "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796704773.818954,
 "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters": 1796560103.652412,
@@ -229,7 +235,6 @@
 "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization": 1796658362.815049,
 "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks": 1796754793.791085,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796496928.56413,
-"https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock": 1796425908.595472,
 "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures": 1796744835.460355,
 "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": 1796568844.364995,
 "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/": 1796745600.8592,
@@ -299,6 +304,10 @@
 [
 1796766296.969672,
 "Congress scrambles to avoid government shutdown looming days away"
+],
+[
+1796780818.970561,
+"Anthropic restricts frontier AI models from code-breaking research"
 ]
 ]
 }
