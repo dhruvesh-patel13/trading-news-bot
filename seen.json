@@ -240,6 +240,7 @@
 "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/": 1796745600.8592,
 "https://investinglive.com/news/canada-trade-balance-c-for-october-4-55b-vs-4-95b-estimate/": 1796744835.460355,
 "https://investinglive.com/news/china-inflation-preview-cpi-seen-slipping-toward-0-5-as-oil-keeps-factory-prices-hot/": 1796769002.144985,
+"https://investinglive.com/news/china-november-cpi-0-6-y-y-expected-0-6-prior-0-7/": 1796783218.862419,
 "https://investinglive.com/news/china-s-export-machine-is-still-humming-so-what-of-the-us-trade-war/": 1796714979.036807,
 "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/": 1796704773.818954,
 "https://investinglive.com/news/eu-china-trade-relations-may-be-headed-for-another-sticky-patch/": 1796718649.23783,
@@ -308,6 +309,10 @@
 [
 1796780818.970561,
 "Anthropic restricts frontier AI models from code-breaking research"
+],
+[
+1796783218.862419,
+"China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)"
 ]
 ]
 }
