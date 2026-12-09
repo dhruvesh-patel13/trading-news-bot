@@ -30,6 +30,7 @@
 "108561511": 1796496928.56413,
 "108561565": 1796486568.381978,
 "108561584": 1796579007.780281,
+"108561738": 1796815706.331895,
 "108561976": 1796579007.780281,
 "108562059": 1796704773.818954,
 "108562173": 1796605810.900761,
@@ -147,6 +148,7 @@
 "108566139": 1796806678.096351,
 "108566145": 1796724151.951343,
 "108566177": 1796724151.951343,
+"108566191": 1796815706.331895,
 "108566209": 1796744835.460355,
 "108566222": 1796780818.970561,
 "108566298": 1796744835.460355,
@@ -204,6 +206,7 @@
 "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears": 1796658362.815049,
 "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": 1796804872.849521,
 "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown": 1796704773.818954,
+"https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash": 1796815706.331895,
 "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week": 1796658362.815049,
 "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump": 1796720487.076293,
 "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks": 1796744835.460355,
@@ -324,6 +327,10 @@
 [
 1796786827.410138,
 "Stock futures slip as traders await Fed interest rate decision: Live updates"
+],
+[
+1796815706.331895,
+"Bitcoin\u2019s realized price fell for a month before crash to $40.8K"
 ]
 ]
 }
