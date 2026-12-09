@@ -175,6 +175,7 @@
 "108566887": 1796819311.334327,
 "108566895": 1796799459.902261,
 "108566898": 1796825630.845868,
+"108566905": 1796854371.09246,
 "108566916": 1796786827.410138,
 "108566917": 1796785024.360115,
 "108566922": 1796794046.099226,
@@ -210,6 +211,7 @@
 "108567517": 1796848855.255854,
 "108567521": 1796844565.457188,
 "108567692": 1796852467.52616,
+"108567709": 1796854371.09246,
 "WP-MKTW-0003041256": 1796848855.255854,
 "WP-MKTW-0003055784": 1796848855.255854,
 "WP-MKTW-0003509216": 1796848855.255854,
@@ -286,6 +288,7 @@
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796848855.255854,
 "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures": 1796744835.460355,
 "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": 1796568844.364995,
+"https://investinglive.com/news/after-the-fed-s-hawkish-hike-japan-s-factory-gate-prices-lead-a-gentler-asian-slate/": 1796854371.09246,
 "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/": 1796745600.8592,
 "https://investinglive.com/news/canada-trade-balance-c-for-october-4-55b-vs-4-95b-estimate/": 1796744835.460355,
 "https://investinglive.com/news/china-inflation-preview-cpi-seen-slipping-toward-0-5-as-oil-keeps-factory-prices-hot/": 1796769002.144985,
@@ -299,6 +302,7 @@
 "https://investinglive.com/news/germany-s-trade-surplus-takes-a-hit-as-exports-stumble-in-october/": 1796804872.849521,
 "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/": 1796786827.410138,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/": 1796597679.456208,
+"https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/": 1796854371.09246,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/": 1796766296.969672,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/": 1796704773.818954,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-us-trade-deficit-swells/": 1796769002.144985,
@@ -330,10 +334,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-103/": 1796804872.849521
 },
 "titles": [
-[
-1796766296.969672,
-"Congress scrambles to avoid government shutdown looming days away"
-],
 [
 1796780818.970561,
 "Anthropic restricts frontier AI models from code-breaking research"
@@ -389,6 +389,10 @@
 [
 1796852467.52616,
 "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead"
+],
+[
+1796854371.09246,
+"Here are the five key takeaways from the Fed rate decision and Warsh's press conference"
 ]
 ]
 }
