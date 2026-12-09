@@ -50,6 +50,7 @@
 "108564499": 1796745600.8592,
 "108564649": 1796538816.828149,
 "108564690": 1796568844.364995,
+"108564695": 1796835880.031014,
 "108564704": 1796704773.818954,
 "108564743": 1796658362.815049,
 "108564758": 1796764492.205369,
@@ -168,6 +169,7 @@
 "108566738": 1796819311.334327,
 "108566783": 1796780818.970561,
 "108566798": 1796812093.305131,
+"108566823": 1796835880.031014,
 "108566829": 1796780818.970561,
 "108566857": 1796788635.420413,
 "108566859": 1796785024.360115,
@@ -195,6 +197,8 @@
 "108567247": 1796829162.249759,
 "108567253": 1796829162.249759,
 "108567259": 1796832773.503071,
+"108567329": 1796835880.031014,
+"108567369": 1796835880.031014,
 "WP-MKTW-0003041256": 1796496928.56413,
 "WP-MKTW-0003055784": 1796496928.56413,
 "WP-MKTW-0003509216": 1796496928.56413,
@@ -212,6 +216,7 @@
 "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears": 1796658362.815049,
 "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": 1796804872.849521,
 "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown": 1796704773.818954,
+"https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision": 1796835880.031014,
 "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash": 1796815706.331895,
 "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week": 1796658362.815049,
 "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump": 1796720487.076293,
@@ -347,6 +352,14 @@
 [
 1796829162.249759,
 "November home sales plunge nearly 15%, even as prices finally fall"
+],
+[
+1796835880.031014,
+"Bitcoin reclaims $50K as markets await Fed rate decision"
+],
+[
+1796835880.031014,
+"Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000"
 ]
 ]
 }
