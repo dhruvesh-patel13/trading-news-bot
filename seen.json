@@ -159,6 +159,7 @@
 "108566647": 1796766296.969672,
 "108566655": 1796759721.281533,
 "108566663": 1796759721.281533,
+"108566667": 1796839152.052404,
 "108566675": 1796780818.970561,
 "108566681": 1796822920.028318,
 "108566695": 1796761527.584243,
@@ -169,6 +170,7 @@
 "108566738": 1796819311.334327,
 "108566783": 1796780818.970561,
 "108566798": 1796812093.305131,
+"108566821": 1796839152.052404,
 "108566823": 1796835880.031014,
 "108566829": 1796780818.970561,
 "108566857": 1796788635.420413,
@@ -199,6 +201,7 @@
 "108567259": 1796832773.503071,
 "108567329": 1796835880.031014,
 "108567369": 1796835880.031014,
+"108567418": 1796839152.052404,
 "WP-MKTW-0003041256": 1796496928.56413,
 "WP-MKTW-0003055784": 1796496928.56413,
 "WP-MKTW-0003509216": 1796496928.56413,
@@ -266,6 +269,7 @@
 "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028": 1796658362.815049,
 "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization": 1796658362.815049,
 "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks": 1796754793.791085,
+"https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants": 1796839152.052404,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796496928.56413,
 "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures": 1796744835.460355,
 "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": 1796568844.364995,
@@ -314,10 +318,6 @@
 },
 "titles": [
 [
-1796751169.516881,
-"Battered in the AI sell-off: The data center buildout is only half the story for this stock"
-],
-[
 1796766296.969672,
 "Congress scrambles to avoid government shutdown looming days away"
 ],
@@ -360,6 +360,10 @@
 [
 1796835880.031014,
 "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000"
+],
+[
+1796839152.052404,
+"Alger\u2019s Dan Chung is long AI despite sell-off. What he\u2019s betting on in 2027"
 ]
 ]
 }
