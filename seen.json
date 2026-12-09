@@ -174,10 +174,12 @@
 "108566675": 1796780818.970561,
 "108566695": 1796761527.584243,
 "108566721": 1796764492.205369,
+"108566726": 1796786827.410138,
 "108566783": 1796780818.970561,
 "108566829": 1796780818.970561,
 "108566859": 1796785024.360115,
 "108566885": 1796780818.970561,
+"108566916": 1796786827.410138,
 "108566917": 1796785024.360115,
 "WP-MKTW-0003041256": 1796496928.56413,
 "WP-MKTW-0003055784": 1796496928.56413,
@@ -218,6 +220,7 @@
 "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy": 1796780818.970561,
 "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push": 1796716813.77833,
 "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796704773.818954,
+"https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports": 1796786827.410138,
 "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters": 1796560103.652412,
 "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens": 1796766296.969672,
 "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": 1796605810.900761,
@@ -249,6 +252,7 @@
 "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/": 1796658362.815049,
 "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/": 1796658362.815049,
 "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/": 1796718649.23783,
+"https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/": 1796786827.410138,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/": 1796597679.456208,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/": 1796766296.969672,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/": 1796704773.818954,
@@ -315,6 +319,18 @@
 [
 1796783218.862419,
 "China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)"
+],
+[
+1796786827.410138,
+"Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%"
+],
+[
+1796786827.410138,
+"Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts"
+],
+[
+1796786827.410138,
+"Stock futures slip as traders await Fed interest rate decision: Live updates"
 ]
 ]
 }
