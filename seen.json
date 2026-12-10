@@ -32,6 +32,7 @@
 "108563963": 1796707652.66011,
 "108564002": 1796707652.66011,
 "108564017": 1796658362.815049,
+"108564047": 1796930406.004183,
 "108564239": 1796744835.460355,
 "108564262": 1796709481.206722,
 "108564487": 1796745600.8592,
@@ -252,8 +253,11 @@
 "108568300": 1796920175.312066,
 "108568305": 1796920175.312066,
 "108568341": 1796928597.265157,
+"108568350": 1796930406.004183,
 "108568381": 1796926791.380412,
+"108568390": 1796930406.004183,
 "108568421": 1796928597.265157,
+"108568445": 1796930406.004183,
 "WP-MKTW-0003041256": 1796848855.255854,
 "WP-MKTW-0003055784": 1796848855.255854,
 "WP-MKTW-0003509216": 1796848855.255854,
@@ -264,6 +268,7 @@
 "WP-MKTW-0003853114": 1796848855.255854,
 "WP-MKTW-0004179843": 1796848855.255854,
 "WP-MKTW-0004255367": 1796848855.255854,
+"https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots": 1796930406.004183,
 "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time": 1796823826.078197,
 "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest": 1796600381.070982,
 "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu": 1796744835.460355,
@@ -427,6 +432,10 @@
 [
 1796928597.265157,
 "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates"
+],
+[
+1796930406.004183,
+"Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback"
 ]
 ]
 }
