@@ -215,7 +215,10 @@
 "108567709": 1796854371.09246,
 "108567721": 1796856350.006979,
 "108567729": 1796863575.257057,
+"108567732": 1796868989.11113,
 "108567802": 1796858162.097667,
+"108567862": 1796868989.11113,
+"108567903": 1796868989.11113,
 "WP-MKTW-0003041256": 1796848855.255854,
 "WP-MKTW-0003055784": 1796848855.255854,
 "WP-MKTW-0003509216": 1796848855.255854,
@@ -332,6 +335,7 @@
 "https://investinglive.com/news/uk-house-prices-snap-four-month-losing-streak-in-november-but-outlook-remains-subdued/": 1796658362.815049,
 "https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/": 1796865378.666495,
 "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/": 1796749346.044787,
+"https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/": 1796868989.11113,
 "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/": 1796829162.249759,
 "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/": 1796745600.8592,
 "https://investinglive.com/news/us-october-trade-balance-120-3b-vs-119-4b-expected/": 1796744835.460355,
@@ -342,10 +346,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-103/": 1796804872.849521
 },
 "titles": [
-[
-1796780818.970561,
-"Anthropic restricts frontier AI models from code-breaking research"
-],
 [
 1796783218.862419,
 "China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)"
