@@ -49,10 +49,6 @@
 "108565061": 1796920175.312066,
 "108565265": 1796658362.815049,
 "108565275": 1796780818.970561,
-"108565285": 1796617197.503435,
-"108565286": 1796617197.503435,
-"108565287": 1796617197.503435,
-"108565304": 1796617197.503435,
 "108565363": 1796658362.815049,
 "108565395": 1796658362.815049,
 "108565398": 1796658362.815049,
@@ -187,6 +183,7 @@
 "108567247": 1796829162.249759,
 "108567253": 1796829162.249759,
 "108567259": 1796832773.503071,
+"108567282": 1796984758.887582,
 "108567329": 1796835880.031014,
 "108567367": 1796920175.312066,
 "108567369": 1796835880.031014,
@@ -259,6 +256,7 @@
 "108568475": 1796934015.0681,
 "108568479": 1796935868.210901,
 "108568531": 1796955528.80347,
+"108568533": 1796984758.887582,
 "108568572": 1796955528.80347,
 "108568593": 1796935868.210901,
 "108568611": 1796955528.80347,
@@ -268,6 +266,10 @@
 "108568766": 1796955528.80347,
 "108568784": 1796955528.80347,
 "108568790": 1796955528.80347,
+"108568798": 1796984758.887582,
+"108568828": 1796984758.887582,
+"108568831": 1796984758.887582,
+"108568872": 1796984758.887582,
 "WP-MKTW-0003041256": 1796848855.255854,
 "WP-MKTW-0003055784": 1796848855.255854,
 "WP-MKTW-0003509216": 1796848855.255854,
@@ -287,6 +289,7 @@
 "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": 1796804872.849521,
 "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown": 1796704773.818954,
 "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures": 1796920175.312066,
+"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks": 1796984758.887582,
 "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision": 1796835880.031014,
 "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets": 1796926791.380412,
 "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash": 1796815706.331895,
@@ -304,6 +307,7 @@
 "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat": 1796658362.815049,
 "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin": 1796725986.591186,
 "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack": 1796704773.818954,
+"https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration": 1796984758.887582,
 "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto": 1796658362.815049,
 "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders": 1796859966.332152,
 "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade": 1796711323.741454,
@@ -359,6 +363,7 @@
 "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control": 1796955528.80347,
 "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants": 1796839152.052404,
 "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto": 1796920175.312066,
+"https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities": 1796984758.887582,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796848855.255854,
 "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures": 1796744835.460355,
 "https://investinglive.com/news/after-the-fed-s-hawkish-hike-japan-s-factory-gate-prices-lead-a-gentler-asian-slate/": 1796854371.09246,
@@ -370,6 +375,7 @@
 "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/": 1796704773.818954,
 "https://investinglive.com/news/eu-china-trade-relations-may-be-headed-for-another-sticky-patch/": 1796718649.23783,
 "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/": 1796658362.815049,
+"https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/": 1796984758.887582,
 "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/": 1796658362.815049,
 "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/": 1796718649.23783,
 "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/": 1796890661.405727,
@@ -382,6 +388,7 @@
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-us-trade-deficit-swells/": 1796769002.144985,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/": 1796794046.099226,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/": 1796879812.833569,
+"https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/": 1796984758.887582,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/": 1796658362.815049,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/": 1796707652.66011,
 "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/": 1796714979.036807,
@@ -395,10 +402,13 @@
 "https://investinglive.com/news/nz-factories-keep-growing-pmi-eases-to-54-1-but-new-orders-and-jobs-point-higher/": 1796955528.80347,
 "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/": 1796887053.72947,
 "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/": 1796707652.66011,
+"https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/": 1796984758.887582,
 "https://investinglive.com/news/the-us-continues-to-bleed-on-the-fiscal-side-as-2027-fiscal-deficit-numbers-rolll-in/": 1796934015.0681,
 "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/": 1796759721.281533,
 "https://investinglive.com/news/there-s-only-one-game-in-town-for-markets-today/": 1796707652.66011,
+"https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/": 1796984758.887582,
 "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/": 1796704773.818954,
+"https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/": 1796984758.887582,
 "https://investinglive.com/news/uk-house-prices-snap-four-month-losing-streak-in-november-but-outlook-remains-subdued/": 1796658362.815049,
 "https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/": 1796865378.666495,
 "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/": 1796749346.044787,
@@ -412,7 +422,8 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-101/": 1796658362.815049,
 "https://investinglive.com/news/what-are-the-main-events-for-today-102/": 1796718649.23783,
 "https://investinglive.com/news/what-are-the-main-events-for-today-103/": 1796804872.849521,
-"https://investinglive.com/news/what-are-the-main-events-for-today-104/": 1796890661.405727
+"https://investinglive.com/news/what-are-the-main-events-for-today-104/": 1796890661.405727,
+"https://investinglive.com/news/what-are-the-main-events-for-today-105/": 1796984758.887582
 },
 "titles": [
 [
@@ -446,6 +457,10 @@
 [
 1796957548.303747,
 "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade"
+],
+[
+1796984758.887582,
+"The market selloff deepens but there's a bit of a twist today"
 ]
 ]
 }
