@@ -2,6 +2,7 @@
 "ids": {
 "108552801": 1796848855.255854,
 "108556525": 1797006804.245045,
+"108556668": 1797046831.178744,
 "108557361": 1796751169.516881,
 "108559195": 1796848855.255854,
 "108559436": 1797008702.754776,
@@ -170,6 +171,7 @@
 "108567282": 1796984758.887582,
 "108567310": 1797000905.690363,
 "108567329": 1796835880.031014,
+"108567336": 1797046831.178744,
 "108567367": 1796920175.312066,
 "108567369": 1796835880.031014,
 "108567388": 1796840957.649681,
@@ -227,6 +229,7 @@
 "108568234": 1796926791.380412,
 "108568235": 1796955528.80347,
 "108568244": 1796920175.312066,
+"108568247": 1797046831.178744,
 "108568284": 1796928597.265157,
 "108568290": 1796920175.312066,
 "108568291": 1797006804.245045,
@@ -251,6 +254,7 @@
 "108568611": 1796955528.80347,
 "108568647": 1796955528.80347,
 "108568655": 1797000905.690363,
+"108568695": 1797046831.178744,
 "108568706": 1797000905.690363,
 "108568725": 1796955528.80347,
 "108568764": 1796955528.80347,
@@ -264,6 +268,7 @@
 "108568842": 1797000905.690363,
 "108568872": 1796984758.887582,
 "108568920": 1797000905.690363,
+"108568933": 1797046831.178744,
 "108568985": 1797000905.690363,
 "108568989": 1797000905.690363,
 "108569015": 1797000905.690363,
@@ -275,8 +280,18 @@
 "108569068": 1797000905.690363,
 "108569114": 1797000905.690363,
 "108569160": 1797006804.245045,
+"108569162": 1797046831.178744,
+"108569166": 1797046831.178744,
+"108569190": 1797046831.178744,
 "108569244": 1797008702.754776,
 "108569275": 1797008702.754776,
+"108569283": 1797046831.178744,
+"108569284": 1797046831.178744,
+"108569293": 1797046831.178744,
+"108569441": 1797046831.178744,
+"108569517": 1797046831.178744,
+"108569649": 1797046831.178744,
+"108569653": 1797046831.178744,
 "WP-MKTW-0003041256": 1796848855.255854,
 "WP-MKTW-0003055784": 1796848855.255854,
 "WP-MKTW-0003509216": 1796848855.255854,
@@ -291,6 +306,7 @@
 "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time": 1796823826.078197,
 "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu": 1796744835.460355,
 "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express": 1796955528.80347,
+"https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound": 1797046831.178744,
 "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates": 1796751169.516881,
 "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": 1796804872.849521,
 "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown": 1796704773.818954,
@@ -334,6 +350,7 @@
 "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook": 1796844565.457188,
 "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027": 1796856350.006979,
 "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy": 1796780818.970561,
+"https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions": 1797046831.178744,
 "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines": 1796829162.249759,
 "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices": 1796872598.507833,
 "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline": 1796813897.713878,
@@ -341,8 +358,10 @@
 "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796704773.818954,
 "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc": 1796844565.457188,
 "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november": 1797000905.690363,
+"https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin": 1797046831.178744,
 "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint": 1796850659.736085,
 "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports": 1796786827.410138,
+"https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network": 1797046831.178744,
 "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue": 1796926791.380412,
 "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens": 1796766296.969672,
 "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures": 1796704773.818954,
@@ -362,6 +381,7 @@
 "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools": 1796920175.312066,
 "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets": 1796926791.380412,
 "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks": 1796754793.791085,
+"https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule": 1797046831.178744,
 "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control": 1796955528.80347,
 "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants": 1796839152.052404,
 "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto": 1796920175.312066,
@@ -382,6 +402,7 @@
 "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/": 1796890661.405727,
 "https://investinglive.com/news/germany-s-trade-surplus-takes-a-hit-as-exports-stumble-in-october/": 1796804872.849521,
 "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/": 1796786827.410138,
+"https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/": 1797046831.178744,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/": 1796854371.09246,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-a-rout-in-stock-markets/": 1796955528.80347,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/": 1796766296.969672,
@@ -400,6 +421,7 @@
 "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/": 1796704773.818954,
 "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/": 1796704773.818954,
 "https://investinglive.com/news/nz-factories-keep-growing-pmi-eases-to-54-1-but-new-orders-and-jobs-point-higher/": 1796955528.80347,
+"https://investinglive.com/news/openai-introduces-gpt-6-3-astra/": 1797046831.178744,
 "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/": 1796887053.72947,
 "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/": 1796707652.66011,
 "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/": 1796984758.887582,
@@ -417,33 +439,15 @@
 "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/": 1796829162.249759,
 "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/": 1796745600.8592,
 "https://investinglive.com/news/us-october-trade-balance-120-3b-vs-119-4b-expected/": 1796744835.460355,
+"https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/": 1797046831.178744,
 "https://investinglive.com/news/us-wholesale-inventories-1-0-vs-0-9-estimate-sales-1-1-vs-2-4-estimate/": 1796829162.249759,
 "https://investinglive.com/news/what-are-the-main-events-for-today-102/": 1796718649.23783,
 "https://investinglive.com/news/what-are-the-main-events-for-today-103/": 1796804872.849521,
 "https://investinglive.com/news/what-are-the-main-events-for-today-104/": 1796890661.405727,
-"https://investinglive.com/news/what-are-the-main-events-for-today-105/": 1796984758.887582
+"https://investinglive.com/news/what-are-the-main-events-for-today-105/": 1796984758.887582,
+"https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/": 1797046831.178744
 },
 "titles": [
-[
-1796928597.265157,
-"Affirm wins FDIC approval to establish its own bank as Fed raises interest rates"
-],
-[
-1796930406.004183,
-"Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback"
-],
-[
-1796955528.80347,
-"Jim Cramer explains what drove Thursday\u2019s sell-off \u2014 and why he sees a buying opportunity"
-],
-[
-1796955528.80347,
-"Stock futures dip after Thursday\u2019s broad sell-off rocks major indexes: Live updates"
-],
-[
-1796957548.303747,
-"Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade"
-],
 [
 1796984758.887582,
 "The market selloff deepens but there's a bit of a twist today"
