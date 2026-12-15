@@ -179,6 +179,7 @@
 "108570663": 1797311404.422144,
 "108570693": 1797311404.422144,
 "108570707": 1797313211.194512,
+"108570724": 1797321456.875173,
 "WP-MKTW-0003041256": 1797237518.54485,
 "WP-MKTW-0003055784": 1797237518.54485,
 "WP-MKTW-0003509216": 1797237518.54485,
@@ -191,6 +192,7 @@
 "WP-MKTW-0004255367": 1797237518.54485,
 "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797205342.939426,
 "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound": 1797046831.178744,
+"https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia": 1797321456.875173,
 "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks": 1797237518.54485,
 "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains": 1797289262.648863,
 "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks": 1796984758.887582,
@@ -266,5 +268,10 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-106/": 1797237518.54485,
 "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/": 1797046831.178744
 },
-"titles": []
+"titles": [
+[
+1797321456.875173,
+"Bitcoin falls below $45K as tech sell-off spreads to Asia"
+]
+]
 }
