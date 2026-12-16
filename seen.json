@@ -200,6 +200,7 @@
 "108571414": 1797393260.198145,
 "108571421": 1797438103.661014,
 "108571450": 1797397293.168649,
+"108571456": 1797439914.942342,
 "108571523": 1797395479.758253,
 "108571540": 1797432690.285006,
 "108571575": 1797432690.285006,
@@ -217,6 +218,7 @@
 "108572069": 1797434219.690712,
 "108572101": 1797432690.285006,
 "108572141": 1797438103.661014,
+"108572169": 1797439914.942342,
 "WP-MKTW-0003041256": 1797237518.54485,
 "WP-MKTW-0003055784": 1797237518.54485,
 "WP-MKTW-0003509216": 1797237518.54485,
@@ -233,6 +235,7 @@
 "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo": 1797432690.285006,
 "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks": 1797237518.54485,
 "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains": 1797289262.648863,
+"https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs": 1797439914.942342,
 "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797237518.54485,
 "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin": 1797371747.202827,
 "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week": 1797237518.54485,
@@ -350,6 +353,10 @@
 [
 1797393260.198145,
 "AMP forecasts mild Australian recession in 2027, with house prices falling 18% from peak"
+],
+[
+1797439914.942342,
+"Bitcoin sinks below $43K as investors pull $780M from ETFs"
 ]
 ]
 }
