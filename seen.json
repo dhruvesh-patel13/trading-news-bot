@@ -221,10 +221,12 @@
 "108572343": 1797445351.036392,
 "108572350": 1797457172.024995,
 "108572403": 1797450763.776983,
+"108572437": 1797459105.144511,
 "108572441": 1797448957.654112,
 "108572449": 1797457172.024995,
 "108572524": 1797455360.630921,
 "108572543": 1797455360.630921,
+"108572606": 1797459105.144511,
 "WP-MKTW-0003041256": 1797237518.54485,
 "WP-MKTW-0003055784": 1797237518.54485,
 "WP-MKTW-0003509216": 1797237518.54485,
@@ -235,6 +237,7 @@
 "WP-MKTW-0003853114": 1797237518.54485,
 "WP-MKTW-0004179843": 1797237518.54485,
 "WP-MKTW-0004255367": 1797237518.54485,
+"https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797459105.144511,
 "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo": 1797343284.725598,
 "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797205342.939426,
 "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia": 1797321456.875173,
@@ -309,6 +312,7 @@
 "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/": 1797246136.46822,
 "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/": 1797283840.525646,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/": 1797373581.413351,
+"https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/": 1797459105.144511,
 "https://investinglive.com/news/investinglive-americas-market-news-wrap-stock-markets-fall-again-us-dollar-climbs/": 1797287450.432836,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/": 1797246136.46822,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/": 1797397293.168649,
@@ -321,7 +325,9 @@
 "https://investinglive.com/news/japan-trade-deficit-more-than-doubles-to-1-22-trillion-yen-as-exports-miss-imports-jump/": 1797380843.464136,
 "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/": 1797343284.725598,
 "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/": 1797438103.661014,
+"https://investinglive.com/news/new-zealand-gdp-preview-a-0-5-rise-may-still-fall-short-of-the-rbnz-s-estimate/": 1797459105.144511,
 "https://investinglive.com/news/new-zealand-prices-fall-3-4-year-over-year/": 1797277861.966314,
+"https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/": 1797459105.144511,
 "https://investinglive.com/news/nz-card-spending-drops-3-3-y-y-in-november-as-services-sector-stays-stuck-in-low-gear/": 1797205342.939426,
 "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/": 1797445351.036392,
 "https://investinglive.com/news/rbc-sees-canada-s-economy-improving-in-2027-forecasts-another-50-bps-from-the-boc/": 1797283840.525646,
@@ -352,10 +358,6 @@
 },
 "titles": [
 [
-1797371747.202827,
-"New York Fed President Williams points to more rate hikes, cites AI's impact"
-],
-[
 1797373581.413351,
 "Bitcoin dormant for 15 years moves at record pace: Galaxy"
 ],
@@ -374,6 +376,10 @@
 [
 1797445351.036392,
 "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry"
+],
+[
+1797459105.144511,
+"New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero"
 ]
 ]
 }
