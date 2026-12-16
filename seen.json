@@ -116,6 +116,7 @@
 "108570132": 1797277861.966314,
 "108570133": 1797277861.966314,
 "108570138": 1797277861.966314,
+"108570169": 1797445351.036392,
 "108570173": 1797277861.966314,
 "108570175": 1797371747.202827,
 "108570190": 1797277861.966314,
@@ -132,6 +133,7 @@
 "108570379": 1797279665.947732,
 "108570386": 1797277861.966314,
 "108570391": 1797277861.966314,
+"108570394": 1797445351.036392,
 "108570398": 1797279665.947732,
 "108570409": 1797282035.806344,
 "108570426": 1797282035.806344,
@@ -164,6 +166,7 @@
 "108570826": 1797343284.725598,
 "108570845": 1797343284.725598,
 "108570852": 1797349271.339445,
+"108570858": 1797445351.036392,
 "108570867": 1797349271.339445,
 "108570891": 1797343284.725598,
 "108570896": 1797371747.202827,
@@ -221,6 +224,11 @@
 "108572101": 1797432690.285006,
 "108572141": 1797438103.661014,
 "108572169": 1797439914.942342,
+"108572178": 1797445351.036392,
+"108572263": 1797445351.036392,
+"108572274": 1797445351.036392,
+"108572309": 1797445351.036392,
+"108572343": 1797445351.036392,
 "WP-MKTW-0003041256": 1797237518.54485,
 "WP-MKTW-0003055784": 1797237518.54485,
 "WP-MKTW-0003509216": 1797237518.54485,
@@ -254,6 +262,7 @@
 "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik": 1797343284.725598,
 "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797397293.168649,
 "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down": 1797277861.966314,
+"https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax": 1797445351.036392,
 "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says": 1797101941.269872,
 "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica": 1797343284.725598,
 "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment": 1797432690.285006,
@@ -285,6 +294,7 @@
 "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade": 1797432690.285006,
 "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval": 1797432690.285006,
 "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/": 1797393260.198145,
+"https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/": 1797445351.036392,
 "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/": 1797395479.758253,
 "https://investinglive.com/news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend/": 1797393260.198145,
 "https://investinglive.com/news/australian-business-activity-falls-at-fastest-pace-since-may-2020-as-flash-pmi-hits-42-4/": 1797377237.304074,
@@ -317,6 +327,7 @@
 "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/": 1797438103.661014,
 "https://investinglive.com/news/new-zealand-prices-fall-3-4-year-over-year/": 1797277861.966314,
 "https://investinglive.com/news/nz-card-spending-drops-3-3-y-y-in-november-as-services-sector-stays-stuck-in-low-gear/": 1797205342.939426,
+"https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/": 1797445351.036392,
 "https://investinglive.com/news/rbc-sees-canada-s-economy-improving-in-2027-forecasts-another-50-bps-from-the-boc/": 1797283840.525646,
 "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/": 1797246136.46822,
 "https://investinglive.com/news/spain-inflation-cools-in-november-but-the-ecb-can-t-take-much-comfort-just-yet/": 1797343284.725598,
@@ -359,6 +370,14 @@
 [
 1797439914.942342,
 "Bitcoin sinks below $43K as investors pull $780M from ETFs"
+],
+[
+1797445351.036392,
+"We're buying more of this high-quality stock as its sell-off continues"
+],
+[
+1797445351.036392,
+"Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry"
 ]
 ]
 }
