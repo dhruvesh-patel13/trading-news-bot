@@ -148,6 +148,7 @@
 "108570845": 1797343284.725598,
 "108570852": 1797349271.339445,
 "108570858": 1797445351.036392,
+"108570859": 1797525273.544737,
 "108570867": 1797349271.339445,
 "108570891": 1797343284.725598,
 "108570896": 1797371747.202827,
@@ -259,6 +260,7 @@
 "108572925": 1797512645.342104,
 "108572938": 1797510841.806887,
 "108572955": 1797514451.204692,
+"108572975": 1797525273.544737,
 "108572978": 1797512645.342104,
 "108572983": 1797519866.874136,
 "108573019": 1797519866.874136,
@@ -267,7 +269,9 @@
 "108573074": 1797518058.059853,
 "108573077": 1797519866.874136,
 "108573200": 1797521668.83566,
+"108573226": 1797525273.544737,
 "108573256": 1797523303.585813,
+"108573290": 1797525273.544737,
 "WP-MKTW-0003041256": 1797237518.54485,
 "WP-MKTW-0003055784": 1797237518.54485,
 "WP-MKTW-0003509216": 1797237518.54485,
@@ -406,6 +410,7 @@
 "https://investinglive.com/news/uk-october-ilo-unemployment-rate-4-7-vs-4-6-expected/": 1797318627.970216,
 "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/": 1797434219.690712,
 "https://investinglive.com/news/us-empire-manufacturing-index-for-december-15-90-vs-estimate-of-10-0/": 1797349271.339445,
+"https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/": 1797525273.544737,
 "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/": 1797516254.86854,
 "https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/": 1797279665.947732,
 "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/": 1797246136.46822,
@@ -414,6 +419,7 @@
 "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/": 1797516254.86854,
 "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/": 1797516254.86854,
 "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/": 1797434219.690712,
+"https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/": 1797525273.544737,
 "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/": 1797349271.339445,
 "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/": 1797434219.690712,
 "https://investinglive.com/news/what-are-the-main-events-for-today-104/": 1797246136.46822,
@@ -466,6 +472,10 @@
 [
 1797521668.83566,
 "JPMorgan says banks are trading like there\u2019s a recession coming"
+],
+[
+1797525273.544737,
+"Oil prices surge 3% as Iran escalates attacks on Middle East tankers"
 ]
 ]
 }
