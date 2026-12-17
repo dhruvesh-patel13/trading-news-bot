@@ -235,6 +235,7 @@
 "108572693": 1797471903.943101,
 "108572711": 1797471903.943101,
 "108572731": 1797478373.665342,
+"108572732": 1797496408.868072,
 "108572773": 1797481977.608484,
 "108572799": 1797492801.906168,
 "WP-MKTW-0003041256": 1797237518.54485,
@@ -250,6 +251,7 @@
 "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797459105.144511,
 "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo": 1797343284.725598,
 "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797205342.939426,
+"https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips": 1797496408.868072,
 "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia": 1797321456.875173,
 "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo": 1797432690.285006,
 "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks": 1797237518.54485,
@@ -398,6 +400,10 @@
 [
 1797468279.035615,
 "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
+],
+[
+1797496408.868072,
+"Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism"
 ]
 ]
 }
