@@ -292,6 +292,7 @@
 "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027": 1797514451.204692,
 "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik": 1797343284.725598,
 "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797397293.168649,
+"https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis": 1797516254.86854,
 "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity": 1797455360.630921,
 "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down": 1797277861.966314,
 "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax": 1797445351.036392,
@@ -340,6 +341,7 @@
 "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/": 1797473853.618713,
 "https://investinglive.com/news/canada-manufacturing-sales-for-october-2-0-vs-2-3-estimate/": 1797277861.966314,
 "https://investinglive.com/news/canada-november-cpi-2-4-y-y-vs-2-6-expected/": 1797277861.966314,
+"https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/": 1797516254.86854,
 "https://investinglive.com/news/canada-wholesale-trade-for-october-0-8-vs-1-8-estimate/": 1797349271.339445,
 "https://investinglive.com/news/china-s-new-home-prices-fall-for-another-month-as-the-property-slump-drags-on-the-economy/": 1797311404.422144,
 "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/": 1797311404.422144,
@@ -377,6 +379,7 @@
 "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/": 1797459105.144511,
 "https://investinglive.com/news/nz-card-spending-drops-3-3-y-y-in-november-as-services-sector-stays-stuck-in-low-gear/": 1797205342.939426,
 "https://investinglive.com/news/nz-gdp-miss-kiwi-falls-and-a-former-labour-candidate-blames-government-policy/": 1797462745.022663,
+"https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/": 1797516254.86854,
 "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/": 1797445351.036392,
 "https://investinglive.com/news/rbc-sees-canada-s-economy-improving-in-2027-forecasts-another-50-bps-from-the-boc/": 1797283840.525646,
 "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/": 1797246136.46822,
@@ -392,10 +395,13 @@
 "https://investinglive.com/news/uk-october-ilo-unemployment-rate-4-7-vs-4-6-expected/": 1797318627.970216,
 "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/": 1797434219.690712,
 "https://investinglive.com/news/us-empire-manufacturing-index-for-december-15-90-vs-estimate-of-10-0/": 1797349271.339445,
+"https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/": 1797516254.86854,
 "https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/": 1797279665.947732,
 "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/": 1797246136.46822,
 "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/": 1797432690.285006,
 "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/": 1797279665.947732,
+"https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/": 1797516254.86854,
+"https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/": 1797516254.86854,
 "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/": 1797434219.690712,
 "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/": 1797349271.339445,
 "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/": 1797434219.690712,
@@ -441,6 +447,10 @@
 [
 1797510841.806887,
 "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears"
+],
+[
+1797516254.86854,
+"Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis"
 ]
 ]
 }
