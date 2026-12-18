@@ -207,8 +207,13 @@ def main():
             print("Reactions: outside report hours.")
             return
         done = load_done(today.isoformat())
+        try:
+            reports = day_reports(today)
+        except Exception as e:  # noqa: BLE001  Nasdaq slow or blocking: skip this run, try again next time
+            print(f"Reactions: Nasdaq calendar unavailable ({e}); skipping this run.")
+            return
         names, rows = set(), []
-        for r in day_reports(today):
+        for r in reports:
             n = short_name(r.get("name")).lower()
             open_now = {"time-pre-market": mins < 16 * 60, "time-after-hours": mins >= 16 * 60}.get(r.get("time"), True)
             if r["cap"] >= MIN_MARKET_CAP and n not in names and r["symbol"] not in done and open_now:
