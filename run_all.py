@@ -20,9 +20,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state.json")
 
 
+TRY_LATER = 75  # a script's "data source is down, retry next run" exit code: not an error
+
+
 def run(script, *args):
+    """True if it finished, False if it failed, None if it asked to retry next run."""
     print(f"--- {script} {' '.join(args)}", flush=True)
-    return subprocess.run([sys.executable, os.path.join(HERE, script), *args]).returncode == 0
+    rc = subprocess.run([sys.executable, os.path.join(HERE, script), *args]).returncode
+    return None if rc == TRY_LATER else rc == 0
 
 
 def main():
@@ -45,7 +50,7 @@ def main():
     recap_due = now.weekday() < 5 and (now.hour, now.minute) >= (16, 10) and state.get("recap") != today
     if task == "recap" or (task == "auto" and recap_due):
         done = run("recap_bot.py", *(["--force"] if task == "recap" else []))
-        ok &= done
+        ok &= done is not False
         if done and task == "auto":
             state["recap"] = today
 

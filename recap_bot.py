@@ -195,13 +195,20 @@ def traded_today(asof):
     return f"{today:%b} {today.day}, {today.year}" in asof
 
 
+TRY_LATER = 75  # run_all.py: not posted yet, but not an error
+
+
 def main():
     dry_run = "--dry-run" in sys.argv
     webhook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
     if not webhook and not dry_run:
         sys.exit("Missing DISCORD_WEBHOOK_URL. Add it as a GitHub secret.")
     out = os.path.join(HERE, "recap_preview.png")
-    ok, summary, asof = build(out)
+    try:
+        ok, summary, asof = build(out)
+    except Exception as e:  # noqa: BLE001  data source slow or down: try again next run
+        print(f"Recap: market data unavailable ({e}); will retry next run.")
+        sys.exit(TRY_LATER)
     if dry_run:
         print(f"Image: {out if ok else 'FAILED'}\n{summary}\nasof: {asof} traded_today={traded_today(asof)}")
         return
