@@ -29,6 +29,7 @@
 "108566041": 1797485588.866411,
 "108566142": 1797292943.974997,
 "108566526": 1797279665.947732,
+"108566681": 1797557384.722527,
 "108566885": 1797491000.49322,
 "108567244": 1797237518.54485,
 "108567367": 1797279665.947732,
@@ -52,6 +53,7 @@
 "108569505": 1797277861.966314,
 "108569626": 1797432690.285006,
 "108569780": 1797349271.339445,
+"108569821": 1797557384.722527,
 "108569850": 1797237518.54485,
 "108569851": 1797237518.54485,
 "108569853": 1797237518.54485,
@@ -275,6 +277,7 @@
 "108573806": 1797551335.617819,
 "108573892": 1797551335.617819,
 "108573906": 1797551335.617819,
+"108573936": 1797557384.722527,
 "WP-MKTW-0003041256": 1797237518.54485,
 "WP-MKTW-0003055784": 1797237518.54485,
 "WP-MKTW-0003509216": 1797237518.54485,
@@ -306,6 +309,7 @@
 "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains": 1797277861.966314,
 "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates": 1797530686.26115,
 "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market": 1797246136.46822,
+"https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797557384.722527,
 "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule": 1797311404.422144,
 "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground": 1797457172.024995,
 "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms": 1797528883.896011,
@@ -395,6 +399,7 @@
 "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/": 1797512645.342104,
 "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/": 1797432690.285006,
 "https://investinglive.com/news/japan-flash-pmi-rises-to-four-month-high-of-53-0-but-confidence-is-weakest-since-2020/": 1797393260.198145,
+"https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/": 1797557384.722527,
 "https://investinglive.com/news/japan-trade-deficit-more-than-doubles-to-1-22-trillion-yen-as-exports-miss-imports-jump/": 1797380843.464136,
 "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/": 1797343284.725598,
 "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/": 1797438103.661014,
@@ -439,10 +444,6 @@
 },
 "titles": [
 [
-1797468279.035615,
-"Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
-],
-[
 1797496408.868072,
 "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism"
 ],
@@ -481,6 +482,10 @@
 [
 1797551335.617819,
 "Nasdaq-100 futures slide, dragged lower by Micron\u2019s post-earnings slump: Live updates"
+],
+[
+1797557384.722527,
+"Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year"
 ]
 ]
 }
