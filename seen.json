@@ -19,7 +19,6 @@
 "108565871": 1797464572.753921,
 "108565960": 1797464572.753921,
 "108566041": 1797485588.866411,
-"108566142": 1797292943.974997,
 "108566526": 1797630831.018518,
 "108566681": 1797557384.722527,
 "108566885": 1797491000.49322,
@@ -52,10 +51,8 @@
 "108570324": 1797447151.458603,
 "108570346": 1797349271.339445,
 "108570394": 1797445351.036392,
-"108570467": 1797292943.974997,
 "108570523": 1797343284.725598,
 "108570540": 1797349271.339445,
-"108570543": 1797295049.616458,
 "108570548": 1797343284.725598,
 "108570591": 1797311404.422144,
 "108570594": 1797343284.725598,
@@ -343,7 +340,6 @@
 "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns": 1797432690.285006,
 "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers": 1797630831.018518,
 "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins": 1797514451.204692,
-"https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292943.974997,
 "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys": 1797371747.202827,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1797608514.382682,
 "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares": 1797371747.202827,
@@ -426,18 +422,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-110/": 1797583989.268498
 },
 "titles": [
-[
-1797551335.617819,
-"Jim Cramer says Wall Street\u2019s worst fears didn\u2019t materialize \u2014 and stocks soared"
-],
-[
-1797551335.617819,
-"Nasdaq-100 futures slide, dragged lower by Micron\u2019s post-earnings slump: Live updates"
-],
-[
-1797557384.722527,
-"Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year"
-],
 [
 1797608514.382682,
 "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
