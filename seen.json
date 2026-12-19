@@ -41,7 +41,6 @@
 "108569203": 1797432690.285006,
 "108569228": 1797466422.557468,
 "108569626": 1797432690.285006,
-"108569780": 1797349271.339445,
 "108569821": 1797557384.722527,
 "108569921": 1797610922.773699,
 "108569997": 1797610922.773699,
@@ -49,20 +48,15 @@
 "108570175": 1797371747.202827,
 "108570199": 1797691429.980826,
 "108570324": 1797447151.458603,
-"108570346": 1797349271.339445,
 "108570394": 1797445351.036392,
-"108570540": 1797349271.339445,
 "108570591": 1797676387.715604,
 "108570716": 1797380843.464136,
 "108570746": 1797470095.238243,
-"108570852": 1797349271.339445,
+"108570845": 1797705059.067583,
 "108570858": 1797445351.036392,
 "108570859": 1797525273.544737,
-"108570867": 1797349271.339445,
 "108570896": 1797371747.202827,
-"108570900": 1797349271.339445,
 "108570938": 1797371747.202827,
-"108570963": 1797349271.339445,
 "108570968": 1797371747.202827,
 "108570990": 1797377237.304074,
 "108570994": 1797371747.202827,
@@ -235,8 +229,10 @@
 "108574579": 1797608514.382682,
 "108574599": 1797612753.404132,
 "108574601": 1797623797.102467,
+"108574608": 1797705059.067583,
 "108574611": 1797608514.382682,
 "108574621": 1797623797.102467,
+"108574622": 1797705059.067583,
 "108574643": 1797614966.894588,
 "108574650": 1797612753.404132,
 "108574694": 1797614966.894588,
@@ -333,7 +329,6 @@
 "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/": 1797473853.618713,
 "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/": 1797516254.86854,
 "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/": 1797608514.382682,
-"https://investinglive.com/news/canada-wholesale-trade-for-october-0-8-vs-1-8-estimate/": 1797349271.339445,
 "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/": 1797608514.382682,
 "https://investinglive.com/news/economic-and-event-calendar-in-asia-wednesday-december-16-2026/": 1797373581.413351,
 "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/": 1797530686.26115,
@@ -372,7 +367,6 @@
 "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/": 1797400914.308238,
 "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": 1797583989.268498,
 "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/": 1797434219.690712,
-"https://investinglive.com/news/us-empire-manufacturing-index-for-december-15-90-vs-estimate-of-10-0/": 1797349271.339445,
 "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/": 1797525273.544737,
 "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/": 1797516254.86854,
 "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/": 1797432690.285006,
@@ -380,7 +374,6 @@
 "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/": 1797516254.86854,
 "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/": 1797434219.690712,
 "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/": 1797525273.544737,
-"https://investinglive.com/news/us-november-ppi-vs-5-9-expected/": 1797349271.339445,
 "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/": 1797434219.690712,
 "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/": 1797608514.382682,
 "https://investinglive.com/news/what-are-the-main-events-for-today-108/": 1797432690.285006,
@@ -388,14 +381,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-110/": 1797583989.268498
 },
 "titles": [
-[
-1797608514.382682,
-"An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
-],
-[
-1797612753.404132,
-"Bank stocks get another upgrade after record losing streak makes them cheap"
-],
 [
 1797623797.102467,
 "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
@@ -411,6 +396,10 @@
 [
 1797630831.018518,
 "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019"
+],
+[
+1797705059.067583,
+"From market rout to rally: How we navigated Wall Street's wild week in stocks"
 ]
 ]
 }
