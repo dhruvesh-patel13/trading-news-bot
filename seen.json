@@ -47,7 +47,6 @@
 "108571383": 1797608514.382682,
 "108571642": 1797583989.268498,
 "108571688": 1797818674.736978,
-"108572043": 1797527077.935398,
 "108572170": 1797783173.048277,
 "108572261": 1797608514.382682,
 "108572301": 1797866673.96437,
@@ -61,16 +60,10 @@
 "108572938": 1797868310.670771,
 "108572982": 1797537907.618958,
 "108573070": 1797623797.102467,
-"108573214": 1797528883.896011,
 "108573224": 1797530686.26115,
-"108573304": 1797528883.896011,
 "108573308": 1797532510.163506,
-"108573339": 1797528883.896011,
 "108573354": 1797608514.382682,
-"108573357": 1797527077.935398,
-"108573360": 1797527077.935398,
 "108573426": 1797541512.936394,
-"108573427": 1797527077.935398,
 "108573474": 1797608514.382682,
 "108573655": 1797551335.617819,
 "108573656": 1797608514.382682,
@@ -189,6 +182,7 @@
 "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap": 1797551335.617819,
 "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions": 1797637512.941708,
 "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone": 1797608514.382682,
+"https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade": 1797875902.916659,
 "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates": 1797530686.26115,
 "https://cointelegraph.com/news/bitget-mica-austria-european-expansion": 1797844653.06608,
 "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara": 1797608514.382682,
@@ -196,7 +190,6 @@
 "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797557384.722527,
 "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797562043.001297,
 "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin": 1797856009.842564,
-"https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms": 1797528883.896011,
 "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": 1797583989.268498,
 "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027": 1797765238.881856,
 "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations": 1797630831.018518,
@@ -212,6 +205,7 @@
 "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization": 1797630831.018518,
 "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base": 1797539314.629762,
 "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million": 1797866673.96437,
+"https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges": 1797875902.916659,
 "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers": 1797630831.018518,
 "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations": 1797850362.820647,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1797608514.382682,
@@ -236,6 +230,8 @@
 "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/": 1797866673.96437,
 "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/": 1797856009.842564,
 "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": 1797583989.268498,
+"https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/": 1797875902.916659,
+"https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/": 1797875902.916659,
 "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/": 1797810028.502098,
 "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/": 1797810028.502098,
 "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/": 1797608514.382682,
@@ -245,6 +241,10 @@
 [
 1797830558.784682,
 "investingLive Asia-Pacific market news: Asian stocks rallied"
+],
+[
+1797875902.916659,
+"TAC bridge suffers 3rd security breach of 2026 as token plunges 88%"
 ]
 ]
 }
