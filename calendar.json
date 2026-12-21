@@ -1,0 +1,38 @@
+{
+"week": "2026-12-21",
+"built": 1797852185,
+"rows": [
+{
+"symbol": "PAYX",
+"name": "Paychex, Inc.",
+"time": "time-pre-market",
+"cap": 39090216960.0,
+"date": "2026-12-22",
+"estimate": false
+},
+{
+"symbol": "KBH",
+"name": "KB Home",
+"time": "time-after-hours",
+"cap": 2401343232.0,
+"date": "2026-12-22",
+"estimate": false
+},
+{
+"symbol": "DRVN",
+"name": "Driven Brands Holdings Inc.",
+"time": "time-after-hours",
+"cap": 1793330432.0,
+"date": "2026-12-21",
+"estimate": true
+},
+{
+"symbol": "VZLA",
+"name": "Vizsla Silver Corp.",
+"time": "time-after-hours",
+"cap": 1147593088.0,
+"date": "2026-12-21",
+"estimate": true
+}
+]
+}
