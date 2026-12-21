@@ -42,10 +42,10 @@ def main():
     ok = True
 
     if task in ("auto", "news"):
-        ok &= run("news_bot.py")
+        ok &= run("news_bot.py") is not False
 
     if task in ("auto", "reactions"):
-        ok &= run("reactions_bot.py")
+        ok &= run("reactions_bot.py") is not False
 
     recap_due = now.weekday() < 5 and (now.hour, now.minute) >= (16, 10) and state.get("recap") != today
     if task == "recap" or (task == "auto" and recap_due):
@@ -61,11 +61,19 @@ def main():
         monday = today
     weekly = task == "weekly" or (task == "auto" and monday and state.get("weekly") != monday)
     if weekly or task in ("earnings", "econ"):
-        earnings = run("earnings_bot.py") if task != "econ" else True
-        econ = run("econ_bot.py") if task != "earnings" else True
-        ok &= earnings and econ
-        if earnings and econ and task == "auto":
-            state["weekly"] = monday
+        # Each half is posted once per week: if the earnings board has to retry, the econ calendar isn't re-posted.
+        parts = state.get("weekly_parts", {}) if task == "auto" else {}
+        earnings = True if task == "econ" or parts.get("earnings") == monday else run("earnings_bot.py")
+        econ = True if task == "earnings" or parts.get("econ") == monday else run("econ_bot.py")
+        ok &= earnings is not False and econ is not False
+        if task == "auto":
+            if earnings:
+                parts["earnings"] = monday
+            if econ:
+                parts["econ"] = monday
+            state["weekly_parts"] = parts
+            if earnings and econ:
+                state["weekly"] = monday
 
     with open(STATE, "w") as f:
         json.dump(state, f, indent=1, sort_keys=True)

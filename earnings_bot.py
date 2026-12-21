@@ -135,7 +135,8 @@ def main():
         embeds.append(embed)
 
     if failed == len(days):
-        sys.exit("Nasdaq's earnings calendar didn't load for any day.")
+        print("Nasdaq's earnings calendar didn't load for any day. Will retry next run.", file=sys.stderr)
+        sys.exit(75)  # run_all.TRY_LATER: data source down, not an error
 
     monday, friday = days[0], days[-1]
     span = f"{monday.strftime('%b')} {monday.day} – {friday.strftime('%b')} {friday.day}"
