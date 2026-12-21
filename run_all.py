@@ -7,6 +7,7 @@
 - Sunday after 6 PM Eastern (or Monday before 9:30 AM if missed): earnings board + economic calendar, once a week.
 
 Run one thing by hand:  python3 run_all.py news | reactions | recap | weekly | earnings | econ
+Test the data sources without posting anything:  python3 run_all.py check
 """
 import json
 import os
@@ -32,6 +33,11 @@ def run(script, *args):
 
 def main():
     task = (sys.argv[1] if len(sys.argv) > 1 else "auto").lower()
+    if task == "check":  # dry runs only: nothing is posted, no state is saved
+        results = {s: run(s, "--dry-run", *a) for s, a in
+                   (("recap_bot.py", []), ("earnings_bot.py", []), ("reactions_bot.py", ["MU", "NKE"]))}
+        print("check:", {k: {True: "ok", False: "FAILED", None: "retry"}[v] for k, v in results.items()})
+        sys.exit(0 if all(results.values()) else 1)
     now = datetime.now(ET)
     today = now.date().isoformat()
     try:

@@ -1,25 +1,27 @@
 #!/usr/bin/env python3
 """Earnings reactions: when a big company reports, post beat/miss and how the stock moved.
 
-Runs every 15 min from run_all.py. Takes today's big reporters (Nasdaq calendar), looks for the
-Zacks results note in each stock's Nasdaq news feed, and posts one card image to #earnings.
+Runs every 15 min from run_all.py. Takes today's big reporters (Yahoo calendar, cached in calendar.json),
+checks Yahoo for the reported EPS vs estimate, and posts one card image to #earnings. Revenue vs estimate
+isn't in Yahoo's free data, so it shows as "—". (Nasdaq's API and news feed started blocking scripts in Dec 2026.)
 Before-open reports post 6 AM-4 PM ET, after-close reports 4 PM-midnight. Each company posts once.
 Test without posting:  python3 reactions_bot.py --dry-run [SYM ...]   (saves reactions_preview.png)
 """
 import html
 import json
 import os
-import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from bot_utils import fetch, post_discord, post_discord_file
-from earnings_bot import NASDAQ_HEADERS, day_reports, short_name
+from bot_utils import post_discord, post_discord_file
+from earnings_bot import short_name
 from earnings_card import LOGO_FIX_JS, _logo_data
 from render import BASE_CSS, FONT_LINK, html_to_png
+import yahoo
+
+YH = yahoo.Yahoo(pause=0.1)
 
 # ---------------- Settings you can change ----------------
 MIN_MARKET_CAP = 10e9   # only companies worth $10B or more
@@ -73,65 +75,26 @@ def save_done(today, done):
         json.dump({"date": today, "done": sorted(done)}, f, indent=1)
 
 
-def find_result(sym, since):
-    """Zacks note in the stock's Nasdaq feed -> (eps_surprise, revenue_surprise or None), else None."""
+def find_result(sym, today):
+    """(eps_surprise %, None) once Yahoo shows the new quarter's EPS, else None."""
     try:
-        feed = fetch(f"https://www.nasdaq.com/feed/rssoutbound?symbol={sym}", timeout=12, tries=1).decode("utf-8", "ignore")
+        eps = yahoo.eps_surprise(YH, sym, today)
     except Exception:  # noqa: BLE001
         return None
-    tag = re.escape(f"({sym})")
-    for item in re.findall(r"<item>(.*?)</item>", feed, re.S):
-        title = (re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", item, re.S) or [None, ""])[1]
-        pub = (re.search(r"<pubDate>(.*?)</pubDate>", item) or [None, ""])[1]
-        if f"({sym})" not in title or not pub:
-            continue
-        try:
-            when = parsedate_to_datetime(pub)
-            when = when if when.tzinfo else when.replace(tzinfo=timezone.utc)
-        except (TypeError, ValueError):
-            continue
-        if when < since:
-            continue
-        desc = (re.search(r"<description>(.*?)</description>", item, re.S) or [None, ""])[1]
-        desc = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(desc))))
-        m = re.search(tag + r" delivered earnings and revenue surprises of ([+-]?[\d.]+)% and ([+-]?[\d.]+)%", desc)
-        if m:
-            return float(m.group(1)), float(m.group(2))
-        m = re.search(tag + r".{0,80}?earnings surprise of ([+-]?[\d.]+)%", desc)
-        if m:
-            return float(m.group(1)), None
-    return None
+    return (eps, None) if eps is not None else None
 
 
-def _num(text):
-    m = re.search(r"-?[\d,]*\.?\d+", (text or "").replace(",", ""))
-    return float(m.group(0)) if m else None
-
-
-def get_move(sym, now):
-    """(percent, label) for the stock's move right now, or (None, label)."""
+def get_moves(symbols, now):
+    """{symbol: percent or None} for the stocks' move right now, plus the label (one Yahoo request)."""
     mins = now.hour * 60 + now.minute
+    key, label = (("preMarketChangePercent", "pre-market") if mins < 9 * 60 + 30 else
+                  ("postMarketChangePercent", "after hours") if mins >= 16 * 60 else
+                  ("regularMarketChangePercent", "today"))
     try:
-        if mins < 9 * 60 + 30 or mins >= 16 * 60:
-            kind, label = ("pre", "pre-market") if mins < 9 * 60 + 30 else ("post", "after hours")
-            d = json.loads(fetch(f"https://api.nasdaq.com/api/quote/{sym}/extended-trading?markettype={kind}&assetclass=stocks",
-                                 headers=NASDAQ_HEADERS, timeout=20, tries=1))["data"] or {}
-            cons = (((d.get("infoTable") or {}).get("rows") or [{}])[0]).get("consolidated") or ""
-            m = re.search(r"\(([+-]?[\d.]+)%\)", cons)
-            if m:
-                return float(m.group(1)), label
-            price = _num(cons)
-            info = json.loads(fetch(f"https://api.nasdaq.com/api/quote/{sym}/info?assetclass=stocks",
-                                    headers=NASDAQ_HEADERS, timeout=20, tries=1))["data"] or {}
-            close = _num((info.get("secondaryData") or info.get("primaryData") or {}).get("lastSalePrice"))
-            if price and close:
-                return round((price / close - 1) * 100, 2), label
-            return None, label
-        info = json.loads(fetch(f"https://api.nasdaq.com/api/quote/{sym}/info?assetclass=stocks",
-                                headers=NASDAQ_HEADERS, timeout=20, tries=1))["data"] or {}
-        return _num((info.get("primaryData") or {}).get("percentageChange")), "today"
+        q = YH.quotes(symbols)
     except Exception:  # noqa: BLE001
-        return None, "today"
+        q = {}
+    return {s: (q.get(s) or {}).get(key) for s in symbols}, label
 
 
 def verdict(eps, rev):
@@ -176,7 +139,7 @@ def render(items, day, out_path):
 <div class="head"><div><div class="kicker">Earnings reactions</div><div class="title">{day.strftime("%A")}, {day.strftime("%b")} {day.day}</div></div>
 <div class="sub">{n} report{"s" if n != 1 else ""} · moves at post time</div></div>
 <div class="grid" style="grid-template-columns: repeat({cols}, 1fr)">{"".join(tiles)}</div>
-<div class="foot"><span>vs est. = how far results came in above or below Wall St.</span><span>Data: Zacks, Nasdaq · Not financial advice</span></div>
+<div class="foot"><span>vs est. = how far results came in above or below Wall St.</span><span>Data: Yahoo Finance · Not financial advice</span></div>
 </div><script>{LOGO_FIX_JS}</script></body></html>"""
     height = 34 + 84 + 18 + rows * 236 + (rows - 1) * 14 + 18 + 26 + 34 + 4
     return html_to_png(page, width, height, out_path)
@@ -201,16 +164,16 @@ def main():
 
     if args:  # test mode: these tickers, any note from the last 4 days
         rows = [{"symbol": s.upper(), "name": s.upper(), "time": ""} for s in args]
-        since, done = now - timedelta(days=4), set()
+        done = set()
     else:
         if now.weekday() >= 5 or mins < 6 * 60:
             print("Reactions: outside report hours.")
             return
         done = load_done(today.isoformat())
         try:
-            reports = day_reports(today)
-        except Exception as e:  # noqa: BLE001  Nasdaq slow or blocking: skip this run, try again next time
-            print(f"Reactions: Nasdaq calendar unavailable ({e}); skipping this run.")
+            reports = [r for r in yahoo.cached_calendar(YH, today) if r["date"] == today.isoformat()]
+        except Exception as e:  # noqa: BLE001  data source slow or down: skip this run, try again next time
+            print(f"Reactions: earnings calendar unavailable ({e}); skipping this run.")
             return
         names, rows = set(), []
         for r in reports:
@@ -219,13 +182,11 @@ def main():
             if r["cap"] >= MIN_MARKET_CAP and n not in names and r["symbol"] not in done and open_now:
                 names.add(n)
                 rows.append(r)
-        since = datetime.combine(today, datetime.min.time(), ET)
     if not rows:
         print("Reactions: nothing waiting.")
         return
 
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(lambda r: find_result(r["symbol"], since), rows))
+    results = [find_result(r["symbol"], today) for r in rows]  # one at a time: Yahoo rate-limits bursts
     found = [r for r, res in zip(rows, results) if res][:MAX_PER_POST]
     for r, res in zip(rows, results):
         if res:
@@ -233,9 +194,9 @@ def main():
     if not found:
         print(f"Reactions: no results out yet for {len(rows)} companies.")
         return
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        for r, (mv, label) in zip(found, pool.map(lambda r: get_move(r["symbol"], now), found)):
-            r["move"], r["label"] = mv, label
+    moves, label = get_moves([r["symbol"] for r in found], now)
+    for r in found:
+        r["move"], r["label"] = moves.get(r["symbol"]), label
 
     text = "📣 **Earnings reactions**\n" + "\n".join(summary_line(r) for r in found)
     out = os.path.join(HERE, "reactions_preview.png")

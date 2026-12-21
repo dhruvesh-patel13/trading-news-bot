@@ -2,20 +2,20 @@
 """Weekly earnings bot: posts the week's big earnings reports to a Discord channel.
 
 Runs Sunday evening on GitHub Actions and posts next week's board (Monday to Friday) as
-one image. Run by hand on a weekday and it posts the current week. Data: Nasdaq's free
-earnings calendar. If the image can't be drawn, it posts a text list instead.
+one image. Run by hand on a weekday and it posts the current week. Data: Yahoo Finance (yahoo.py;
+Nasdaq's calendar API started blocking scripts in Dec 2026). If the image can't be drawn, it posts a text list instead.
 
 Test without posting:   python3 earnings_bot.py --dry-run   (also saves earnings_preview.png)
 """
-import json
 import os
 import re
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from bot_utils import embed_size, fetch, post_discord, post_discord_file
+from bot_utils import embed_size, post_discord, post_discord_file
 from earnings_card import render_board
+import yahoo
 
 # ---------------- Settings you can change ----------------
 MIN_MARKET_CAP = 1e9    # only companies worth $1B or more
@@ -64,15 +64,11 @@ def short_name(name):
 
 def week_days(today):
     """Sat/Sun -> next Mon..Fri. Weekday -> this week's Mon..Fri."""
-    monday = today + timedelta(days=7 - today.weekday()) if today.weekday() >= 5 else today - timedelta(days=today.weekday())
-    return [monday + timedelta(days=i) for i in range(5)]
+    return yahoo.week_of(today)
 
 
-def day_reports(day):
-    raw = fetch(f"https://api.nasdaq.com/api/calendar/earnings?date={day.isoformat()}", headers=NASDAQ_HEADERS)
-    rows = (json.loads(raw).get("data") or {}).get("rows") or []
-    for r in rows:
-        r["cap"] = money(r.get("marketCap"))
+def day_reports(day, calendar):
+    rows = [dict(r) for r in calendar if r["date"] == day.isoformat()]
     rows.sort(key=lambda r: r["cap"], reverse=True)
     return rows
 
@@ -111,17 +107,15 @@ def main():
         sys.exit("Missing DISCORD_EARNINGS_WEBHOOK_URL. Add it as a GitHub secret.")
 
     days = week_days(datetime.now(EASTERN).date())
-    board, embeds, shown_all, failed, total = [], [], [], 0, 0
+    try:
+        calendar = yahoo.week_calendar(yahoo.Yahoo(), days, MIN_MARKET_CAP)
+    except Exception as e:  # noqa: BLE001
+        print(f"Yahoo earnings calendar didn't load ({e}). Will retry next run.", file=sys.stderr)
+        sys.exit(75)  # run_all.TRY_LATER: data source down, not an error
+    board, embeds, shown_all, total = [], [], [], 0
     for day in days:
         title = day.strftime("%A, %b ") + str(day.day)
-        try:
-            rows = day_reports(day)
-        except Exception as e:  # noqa: BLE001
-            print(f"! {day} failed: {e}", file=sys.stderr)
-            failed += 1
-            board.append((day, [], [], 0))
-            embeds.append({"title": title, "description": "Couldn't load this day. Check nasdaq.com/market-activity/earnings.", "color": COLOR})
-            continue
+        rows = day_reports(day, calendar)
         total += len(rows)
         bmo, amc = split_sessions(rows)
         shown = bmo + amc
@@ -134,16 +128,12 @@ def main():
             embed["footer"] = {"text": f"+{len(rows) - len(top)} more companies also report"}
         embeds.append(embed)
 
-    if failed == len(days):
-        print("Nasdaq's earnings calendar didn't load for any day. Will retry next run.", file=sys.stderr)
-        sys.exit(75)  # run_all.TRY_LATER: data source down, not an error
-
     monday, friday = days[0], days[-1]
     span = f"{monday.strftime('%b')} {monday.day} – {friday.strftime('%b')} {friday.day}"
     top = sorted(shown_all, key=lambda r: r["cap"], reverse=True)[:6]
     tickers = ", ".join(f"`{r['symbol']}`" for r in top)
     image_text = f"📅 **Earnings this week · {span}**" + (f"\n**Biggest:** {tickers}" if top else "")
-    subtitle = (f"<b>{total}</b> companies report this week<br>"
+    subtitle = (f"<b>{total}</b> US companies worth ${MIN_MARKET_CAP / 1e9:.0f}B+ report this week<br>"
                 f"Showing the biggest (worth ${MIN_MARKET_CAP / 1e9:.0f}B+), up to {PER_SESSION} per slot")
     image_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "earnings_preview.png")
     week_label = f"Week of {monday.strftime('%B')} {monday.day}, {monday.year}"

@@ -2,8 +2,8 @@
 """Daily market recap: after the close, posts one image with how the market moved today.
 
 Tiles: S&P 500, Nasdaq 100, Dow, Russell 2000, gold, oil (via their big ETFs), Bitcoin, Ethereum,
-each with a sparkline. Plus the Nasdaq-100's top gainers and losers and the crypto Fear & Greed score.
-Data: Nasdaq (free quote API), CoinGecko, alternative.me.
+each with a sparkline. Plus the top gainers and losers among US stocks worth $10B+ and the crypto Fear & Greed score.
+Data: Yahoo Finance (yahoo.py; Nasdaq's API started blocking scripts in Dec 2026), CoinGecko, alternative.me.
 
 Test without posting:   python3 recap_bot.py --dry-run   (saves recap_preview.png)
 """
@@ -18,11 +18,13 @@ from zoneinfo import ZoneInfo
 from bot_utils import fetch, post_discord, post_discord_file
 from earnings_card import LOGO_FIX_JS, _logo_data
 from render import BASE_CSS, FONT_LINK, html_to_png
+import yahoo
 
 BOT_NAME = "Market Recap"
 EASTERN = ZoneInfo("America/New_York")
 HERE = os.path.dirname(os.path.abspath(__file__))
-NASDAQ = {"Accept": "application/json", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
+YH = yahoo.Yahoo(pause=0.1)
+MOVER_CAP = 10e9  # movers: US-listed stocks worth $10B+
 
 ETFS = [("SPY", "S&P 500"), ("QQQ", "Nasdaq 100"), ("DIA", "Dow Jones"), ("IWM", "Russell 2000"),
         ("GLD", "Gold"), ("USO", "Oil")]
@@ -74,14 +76,18 @@ def num(text):
 
 
 def etf_quote(sym):
-    d = json.loads(fetch(f"https://api.nasdaq.com/api/quote/{sym}/chart?assetclass=etf", headers=NASDAQ))["data"]
+    res = YH.chart(sym, "1d", "5m")
+    m = res["meta"]
+    closes = res["indicators"]["quote"][0].get("close") or []
     pts = []
-    for p in d.get("chart") or []:
-        t = datetime.fromtimestamp(p["x"] / 1000, tz=ZoneInfo("UTC")).replace(tzinfo=None)  # Nasdaq x is ET wall time as epoch
-        if (t.hour, t.minute) >= (9, 30) and (t.hour, t.minute) <= (16, 0):
-            pts.append(p["y"])
-    return {"price": num(d["lastSalePrice"]), "pct": num(d["percentageChange"]), "prev": num(d.get("previousClose")),
-            "points": pts, "asof": d.get("timeAsOf", "")}
+    for t, c in zip(res.get("timestamp") or [], closes):
+        et = datetime.fromtimestamp(t, EASTERN)
+        if c is not None and (9, 30) <= (et.hour, et.minute) <= (16, 0):
+            pts.append(c)
+    price = m.get("regularMarketPrice") or (pts[-1] if pts else 0.0)
+    prev = m.get("chartPreviousClose") or m.get("previousClose") or price
+    return {"price": price, "pct": (price / prev - 1) * 100 if prev else 0.0, "prev": prev, "points": pts,
+            "asof": datetime.fromtimestamp(m.get("regularMarketTime") or 0, EASTERN)}
 
 
 def coin_quote(cid):
@@ -92,11 +98,12 @@ def coin_quote(cid):
 
 
 def movers():
-    d = json.loads(fetch("https://api.nasdaq.com/api/marketmovers?assetclass=stocks&exchangestatus=currentMarket&limit=100",
-                         headers=NASDAQ))["data"]["STOCKS"]["Nasdaq100Movers"]["table"]["rows"]
-    rows = [r for r in d if r.get("change")]
-    rows.sort(key=lambda r: num(r["change"]), reverse=True)
-    return rows[:5], list(reversed(rows[-5:]))
+    def side(order):
+        quotes, _ = YH.screen(MOVER_CAP, sort_field="percentchange", sort_type=order, size=5)
+        return [{"symbol": q["symbol"], "name": q.get("shortName") or q.get("longName") or q["symbol"],
+                 "change": q.get("regularMarketChangePercent") or 0.0, "lastSalePrice": q.get("regularMarketPrice") or 0.0}
+                for q in quotes[:5]]
+    return side("DESC"), side("ASC")
 
 
 def fear_greed():
@@ -143,7 +150,7 @@ def mover_rows(rows, logos):
         sym = html.escape(r["symbol"])
         logo = logos.get(r["symbol"])
         lg = f'<div class="logo"><img data-sym="{sym}" src="{logo}"></div>' if logo else f'<div class="logo letter">{sym[:1]}</div>'
-        name = r["name"].replace(" Common Stock", "").replace(" Class A", "").replace(" Ordinary Shares", "")
+        name = r["name"].replace(" Common Stock", "").replace(" Class A", "").replace(" Ordinary Shares", "").replace(", Inc.", "").replace(" Inc.", "")
         pct = num(r["change"])
         out.append(f'<div class="row">{lg}<div class="who"><div class="tk">{sym}</div><div class="nm">{html.escape(name)}</div></div>'
                    f'<div class="last">${num(r["lastSalePrice"]):,.2f}</div>'
@@ -176,9 +183,9 @@ def build(out_path):
     page = f"""<!doctype html><html><head><meta charset="utf-8">{FONT_LINK}<style>{CSS}</style></head><body><div class="wrap">
 <div class="head"><div><div class="kicker">Market close</div><div class="title">{today.strftime("%A, %B")} {today.day}</div></div>{fg_html}</div>
 <div class="tiles">{"".join(tiles)}</div>
-<div class="movers"><div class="mv"><div class="mvh g">▲ Nasdaq-100 top gainers</div>{mover_rows(gainers, logos)}</div>
-<div class="mv"><div class="mvh l">▼ Nasdaq-100 top losers</div>{mover_rows(losers, logos)}</div></div>
-<div class="foot"><span>Stocks via their big ETFs (SPY, QQQ, DIA, IWM, GLD, USO) · crypto is 24h</span><span>Data: Nasdaq, CoinGecko · Not financial advice</span></div>
+<div class="movers"><div class="mv"><div class="mvh g">▲ Top gainers · US stocks $10B+</div>{mover_rows(gainers, logos)}</div>
+<div class="mv"><div class="mvh l">▼ Top losers · US stocks $10B+</div>{mover_rows(losers, logos)}</div></div>
+<div class="foot"><span>Stocks via their big ETFs (SPY, QQQ, DIA, IWM, GLD, USO) · crypto is 24h</span><span>Data: Yahoo Finance, CoinGecko · Not financial advice</span></div>
 </div><script>{LOGO_FIX_JS}</script></body></html>"""
     height = 34 + 84 + 22 + 2 * 178 + 12 + 12 + 300 + 18 + 26 + 34
     ok = html_to_png(page, WIDTH, height, out_path)
@@ -191,8 +198,7 @@ def build(out_path):
 
 def traded_today(asof):
     """True if SPY's last trade is from today (skips weekends and market holidays)."""
-    today = datetime.now(EASTERN)
-    return f"{today:%b} {today.day}, {today.year}" in asof
+    return asof.date() == datetime.now(EASTERN).date()
 
 
 TRY_LATER = 75  # run_all.py: not posted yet, but not an error

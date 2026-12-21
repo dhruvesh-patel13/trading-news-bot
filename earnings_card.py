@@ -147,7 +147,7 @@ def render_board(days, week_label, subtitle, out_path, short_name):
 <div class="head"><div><div class="kicker">Earnings this week</div><div class="title">{html.escape(week_label)}</div></div>
 <div class="sub">{subtitle}</div></div>
 <div class="board">{"".join(heads)}{"".join(cards)}</div>
-<div class="foot"><span>Biggest companies first · Times are US Eastern</span><span>Data: Nasdaq · Not financial advice</span></div>
+<div class="foot"><span>Biggest companies first · Times are US Eastern</span><span>Data: Yahoo Finance · Not financial advice</span></div>
 </div><script>{LOGO_FIX_JS}</script></body></html>"""
 
     card_h = CARD_PAD * 2 + rows * ROW_H + (MORE_H if any_more else 0)
