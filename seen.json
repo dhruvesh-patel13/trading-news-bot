@@ -77,6 +77,7 @@
 "108574558": 1797608514.382682,
 "108574574": 1797608514.382682,
 "108574579": 1797608514.382682,
+"108574591": 1797921096.413179,
 "108574599": 1797612753.404132,
 "108574601": 1797623797.102467,
 "108574608": 1797705059.067583,
@@ -235,6 +236,7 @@
 "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/": 1797899978.562774,
 "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/": 1797866673.96437,
 "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/": 1797909996.389013,
+"https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/": 1797921096.413179,
 "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/": 1797856009.842564,
 "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": 1797583989.268498,
 "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/": 1797901802.916809,
@@ -253,6 +255,10 @@
 [
 1797908201.073576,
 "China's record-low bond yields are stoking worries of a Japan-style stagnation"
+],
+[
+1797921096.413179,
+"UK GDP the only item on the menu today as European markets wind down for Christmas"
 ]
 ]
 }
