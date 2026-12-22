@@ -166,6 +166,7 @@
 "108575843": 1797899978.562774,
 "108575846": 1797908201.073576,
 "108575848": 1797908201.073576,
+"108575934": 1797926495.587671,
 "WP-MKTW-0003041256": 1797608514.382682,
 "WP-MKTW-0003055784": 1797608514.382682,
 "WP-MKTW-0003509216": 1797608514.382682,
@@ -240,6 +241,7 @@
 "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/": 1797909996.389013,
 "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/": 1797921096.413179,
 "https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/": 1797922895.161867,
+"https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/": 1797926495.587671,
 "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/": 1797856009.842564,
 "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": 1797583989.268498,
 "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/": 1797901802.916809,
@@ -266,6 +268,10 @@
 [
 1797922895.161867,
 "UK Q3 final GDP +0.6% vs +0.7% q/q prelim"
+],
+[
+1797926495.587671,
+"UK Q3 GDP revised lower but services resilience keeps growth on track"
 ]
 ]
 }
