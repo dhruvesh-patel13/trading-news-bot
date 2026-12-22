@@ -62,7 +62,6 @@
 "108573766": 1797608514.382682,
 "108573792": 1797783173.048277,
 "108573872": 1797608514.382682,
-"108574053": 1797562043.001297,
 "108574090": 1797691429.980826,
 "108574091": 1797879500.326566,
 "108574105": 1797583989.268498,
@@ -163,6 +162,8 @@
 "108575799": 1797894558.192948,
 "108575820": 1797894558.192948,
 "108575843": 1797899978.562774,
+"108575846": 1797908201.073576,
+"108575848": 1797908201.073576,
 "WP-MKTW-0003041256": 1797608514.382682,
 "WP-MKTW-0003055784": 1797608514.382682,
 "WP-MKTW-0003509216": 1797608514.382682,
@@ -192,7 +193,6 @@
 "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses": 1797879500.326566,
 "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch": 1797630831.018518,
 "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797894558.192948,
-"https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797562043.001297,
 "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin": 1797856009.842564,
 "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": 1797583989.268498,
 "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027": 1797765238.881856,
@@ -250,6 +250,10 @@
 [
 1797875902.916659,
 "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%"
+],
+[
+1797908201.073576,
+"China's record-low bond yields are stoking worries of a Japan-style stagnation"
 ]
 ]
 }
