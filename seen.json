@@ -246,6 +246,7 @@
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1797956278.966687,
 "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals": 1797783173.048277,
 "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/": 1797816879.41773,
+"https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/": 1798036333.609572,
 "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/": 1797956278.966687,
 "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/": 1797810028.502098,
 "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/": 1798018276.009548,
@@ -284,8 +285,11 @@
 "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": 1797931921.63173,
 "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/": 1797901802.916809,
 "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/": 1797951766.125213,
+"https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/": 1798036333.609572,
 "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/": 1797948159.326047,
 "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/": 1797875902.916659,
+"https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/": 1798036333.609572,
+"https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/": 1798036333.609572,
 "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/": 1797875902.916659,
 "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/": 1798002876.089829,
 "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/": 1797810028.502098,
@@ -301,6 +305,10 @@
 [
 1798018276.009548,
 "Spain Q3 GDP revised higher as economy continues to outpace the euro area"
+],
+[
+1798036333.609572,
+"Canada October GDP +0.2% vs +0.2% expected"
 ]
 ]
 }
