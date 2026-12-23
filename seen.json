@@ -150,6 +150,7 @@
 "108576302": 1798032726.618984,
 "108576315": 1797961692.900194,
 "108576321": 1797959888.22298,
+"108576326": 1798048979.235361,
 "108576344": 1797972119.804911,
 "108576345": 1797986583.390912,
 "108576352": 1798037976.706712,
@@ -179,8 +180,11 @@
 "108576790": 1798037976.706712,
 "108576816": 1798041745.179757,
 "108576838": 1798041745.179757,
+"108576855": 1798048979.235361,
 "108576856": 1798043563.776094,
 "108576857": 1798043563.776094,
+"108576872": 1798048979.235361,
+"108576889": 1798048979.235361,
 "WP-MKTW-0003041256": 1797956278.966687,
 "WP-MKTW-0003055784": 1797956278.966687,
 "WP-MKTW-0003509216": 1797956278.966687,
@@ -197,6 +201,7 @@
 "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs": 1797935532.420869,
 "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade": 1797894558.192948,
 "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data": 1797970283.167143,
+"https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises": 1798048979.235361,
 "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review": 1798020086.674901,
 "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows": 1797848270.186724,
 "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows": 1797933727.03327,
@@ -311,6 +316,10 @@
 [
 1798036333.609572,
 "Canada October GDP +0.2% vs +0.2% expected"
+],
+[
+1798048979.235361,
+"Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
 ]
 ]
 }
