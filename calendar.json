@@ -1,29 +1,29 @@
 {
 "week": "2026-12-21",
-"built": 1797937350,
+"built": 1798023725,
 "rows": [
 {
 "symbol": "PAYX",
 "name": "Paychex, Inc.",
 "time": "time-pre-market",
-"cap": 38253662208.0,
+"cap": 38979862528.0,
 "date": "2026-12-22",
-"estimate": false
+"estimate": true
 },
 {
 "symbol": "KBH",
 "name": "KB Home",
 "time": "time-after-hours",
-"cap": 2290755072.0,
+"cap": 2351517952.0,
 "date": "2026-12-22",
-"estimate": false
+"estimate": true
 },
 {
 "symbol": "DRVN",
 "name": "Driven Brands Holdings Inc.",
 "time": "time-after-hours",
-"cap": 1903867008.0,
-"date": "2026-12-22",
+"cap": 1908816384.0,
+"date": "2026-12-23",
 "estimate": true
 }
 ]
