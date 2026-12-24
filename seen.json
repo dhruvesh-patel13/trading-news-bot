@@ -1,7 +1,6 @@
 {
 "ids": {
 "108559930": 1798094780.377348,
-"108561594": 1797783173.048277,
 "108562173": 1798025512.515657,
 "108564262": 1797818674.736978,
 "108564487": 1797818674.736978,
@@ -11,7 +10,6 @@
 "108565275": 1797840229.814561,
 "108565871": 1797818674.736978,
 "108565960": 1797818674.736978,
-"108566458": 1797783173.048277,
 "108566526": 1797979347.909915,
 "108566681": 1797904116.675504,
 "108566885": 1797840229.814561,
@@ -28,7 +26,6 @@
 "108569821": 1797904116.675504,
 "108569921": 1797959888.22298,
 "108569997": 1797959888.22298,
-"108570323": 1797783173.048277,
 "108570346": 1798054403.075217,
 "108570591": 1798025512.515657,
 "108570708": 1797840229.814561,
@@ -39,18 +36,15 @@
 "108571145": 1797965304.666709,
 "108571415": 1797984763.465043,
 "108571688": 1797818674.736978,
-"108572170": 1797783173.048277,
 "108572250": 1798098399.783995,
 "108572301": 1797866673.96437,
 "108572312": 1797959888.22298,
-"108572535": 1797783173.048277,
 "108572731": 1797826890.316243,
 "108572794": 1797846392.850781,
 "108572810": 1797899978.562774,
 "108572830": 1798094780.377348,
 "108572938": 1797868310.670771,
 "108573234": 1798032726.618984,
-"108573792": 1797783173.048277,
 "108574091": 1797879500.326566,
 "108574488": 1798010490.831534,
 "108574591": 1797921096.413179,
@@ -63,14 +57,9 @@
 "108574852": 1797797354.768119,
 "108575003": 1797866673.96437,
 "108575005": 1797953574.660688,
-"108575079": 1797783173.048277,
-"108575182": 1797783173.048277,
-"108575188": 1797783173.048277,
-"108575189": 1797783173.048277,
 "108575207": 1797903613.241014,
 "108575208": 1798002876.089829,
 "108575213": 1797797354.768119,
-"108575215": 1797783173.048277,
 "108575216": 1797797354.768119,
 "108575217": 1797797354.768119,
 "108575218": 1797810028.502098,
@@ -254,7 +243,6 @@
 "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797894558.192948,
 "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797826890.316243,
 "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797818674.736978,
-"https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters": 1797783173.048277,
 "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report": 1797970283.167143,
 "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": 1798047158.802384,
 "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control": 1797850362.820647,
@@ -277,7 +265,6 @@
 "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968463.143534,
 "https://cointelegraph.com/news/what-happened-in-crypto-today": 1797956278.966687,
 "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law": 1798050772.412124,
-"https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals": 1797783173.048277,
 "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/": 1797816879.41773,
 "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/": 1798036333.609572,
 "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/": 1797956278.966687,
@@ -316,6 +303,7 @@
 "https://investinglive.com/news/spain-q3-final-gdp-0-7-vs-0-6-q-q-prelim/": 1798014655.583771,
 "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/": 1798018276.009548,
 "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/": 1797968463.143534,
+"https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/": 1798129986.985025,
 "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/": 1797921096.413179,
 "https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/": 1797922895.161867,
 "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/": 1797926495.587671,
@@ -350,6 +338,10 @@
 [
 1798077118.070721,
 "Evernode to shut down and relaunch after hack, warns against buying EVR"
+],
+[
+1798129986.985025,
+"Trump 1.0 vs. Biden vs. Trump 2.0 \u2014 How do GDP growth and inflation stack up?"
 ]
 ]
 }
