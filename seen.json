@@ -21,6 +21,7 @@
 "108568144": 1797979347.909915,
 "108568445": 1797979347.909915,
 "108568539": 1797871923.974635,
+"108568989": 1798077118.070721,
 "108569799": 1797834175.272806,
 "108569821": 1797904116.675504,
 "108569921": 1797959888.22298,
@@ -29,7 +30,6 @@
 "108570346": 1798054403.075217,
 "108570591": 1798025512.515657,
 "108570708": 1797840229.814561,
-"108570716": 1797730799.485831,
 "108570845": 1798052583.543686,
 "108571046": 1797956278.966687,
 "108571102": 1797956278.966687,
@@ -163,6 +163,7 @@
 "108576532": 1798021903.678891,
 "108576539": 1798025512.515657,
 "108576543": 1798002876.089829,
+"108576544": 1798077118.070721,
 "108576546": 1797986583.390912,
 "108576574": 1797995628.983034,
 "108576594": 1798002876.089829,
@@ -232,6 +233,7 @@
 "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch": 1797937334.724318,
 "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade": 1798030924.102374,
 "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027": 1797765238.881856,
+"https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077118.070721,
 "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows": 1797972119.804911,
 "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798001050.100131,
 "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards": 1797866673.96437,
@@ -337,6 +339,10 @@
 [
 1798072546.872031,
 "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates"
+],
+[
+1798077118.070721,
+"Evernode to shut down and relaunch after hack, warns against buying EVR"
 ]
 ]
 }
