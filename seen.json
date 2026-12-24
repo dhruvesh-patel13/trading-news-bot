@@ -232,6 +232,7 @@
 "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797911801.195963,
 "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses": 1797879500.326566,
 "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797894558.192948,
+"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798135398.523368,
 "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban": 1798018276.009548,
 "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal": 1797949965.637015,
 "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin": 1797856009.842564,
@@ -332,10 +333,6 @@
 },
 "titles": [
 [
-1798048979.235361,
-"Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
-],
-[
 1798072546.872031,
 "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates"
 ],
@@ -354,6 +351,10 @@
 [
 1798131790.030378,
 "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback"
+],
+[
+1798135398.523368,
+"Butter Network urges users to revoke token approvals as exploit losses top $3 million"
 ]
 ]
 }
