@@ -180,9 +180,11 @@
 "108576858": 1798058045.715293,
 "108576872": 1798048979.235361,
 "108576889": 1798048979.235361,
+"108576911": 1798131790.030378,
 "108576915": 1798052583.543686,
 "108576959": 1798056245.07016,
 "108577012": 1798061647.835473,
+"108577023": 1798131790.030378,
 "108577053": 1798072546.872031,
 "108577091": 1798072546.872031,
 "108577113": 1798078947.02647,
@@ -194,6 +196,7 @@
 "108577229": 1798126378.268482,
 "108577236": 1798120066.42634,
 "108577266": 1798122468.47518,
+"108577305": 1798131790.030378,
 "WP-MKTW-0003041256": 1797956278.966687,
 "WP-MKTW-0003055784": 1797956278.966687,
 "WP-MKTW-0003509216": 1797956278.966687,
@@ -213,6 +216,7 @@
 "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade": 1797894558.192948,
 "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data": 1797970283.167143,
 "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises": 1798048979.235361,
+"https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks": 1798131790.030378,
 "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review": 1798020086.674901,
 "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows": 1797848270.186724,
 "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows": 1797933727.03327,
@@ -342,6 +346,14 @@
 [
 1798129986.985025,
 "Trump 1.0 vs. Biden vs. Trump 2.0 \u2014 How do GDP growth and inflation stack up?"
+],
+[
+1798131790.030378,
+"Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
+],
+[
+1798131790.030378,
+"Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback"
 ]
 ]
 }
