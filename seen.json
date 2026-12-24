@@ -190,6 +190,8 @@
 "108576915": 1798052583.543686,
 "108576959": 1798056245.07016,
 "108577012": 1798061647.835473,
+"108577053": 1798072546.872031,
+"108577091": 1798072546.872031,
 "WP-MKTW-0003041256": 1797956278.966687,
 "WP-MKTW-0003055784": 1797956278.966687,
 "WP-MKTW-0003509216": 1797956278.966687,
@@ -200,6 +202,7 @@
 "WP-MKTW-0003853114": 1797956278.966687,
 "WP-MKTW-0004179843": 1797956278.966687,
 "WP-MKTW-0004255367": 1797956278.966687,
+"https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798072546.872031,
 "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov": 1797946352.718286,
 "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797797354.768119,
 "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas": 1798023706.398335,
@@ -332,6 +335,10 @@
 [
 1798048979.235361,
 "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
+],
+[
+1798072546.872031,
+"Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates"
 ]
 ]
 }
