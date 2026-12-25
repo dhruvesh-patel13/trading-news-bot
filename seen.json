@@ -177,6 +177,7 @@
 "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798163492.032177,
 "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798137202.82832,
 "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov": 1797946352.718286,
+"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798222812.374806,
 "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas": 1798023706.398335,
 "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce": 1798103829.464647,
 "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs": 1797935532.420869,
@@ -193,7 +194,6 @@
 "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797896360.638697,
 "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats": 1797942746.874132,
 "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses": 1798191137.77929,
-"https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade": 1797875902.916659,
 "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data": 1797961692.900194,
 "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797899978.562774,
 "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797911801.195963,
@@ -223,7 +223,6 @@
 "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798094780.377348,
 "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc": 1797940941.179371,
 "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027": 1797948159.326047,
-"https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges": 1797875902.916659,
 "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight": 1798111062.593229,
 "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes": 1798032726.618984,
 "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797894558.192948,
@@ -274,21 +273,15 @@
 "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/": 1797951766.125213,
 "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/": 1798036333.609572,
 "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/": 1797948159.326047,
-"https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/": 1797875902.916659,
 "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/": 1798036333.609572,
 "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/": 1798036333.609572,
 "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/": 1798039940.709156,
-"https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/": 1797875902.916659,
 "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/": 1798002876.089829,
 "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/": 1798054403.075217,
 "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/": 1797956278.966687,
 "https://investinglive.com/news/what-are-the-main-events-for-today-110/": 1797931921.63173
 },
 "titles": [
-[
-1798135398.523368,
-"Butter Network urges users to revoke token approvals as exploit losses top $3 million"
-],
 [
 1798180344.777006,
 "China stocks head for worst week in two months as tighter US chip curbs hit sentiment"
