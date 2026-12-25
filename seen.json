@@ -221,6 +221,7 @@
 "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798135398.523368,
 "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban": 1798018276.009548,
 "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal": 1797949965.637015,
+"https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798207386.08432,
 "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797968463.143534,
 "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981150.38615,
 "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798054403.075217,
@@ -330,6 +331,10 @@
 [
 1798192942.600434,
 "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
+],
+[
+1798207386.08432,
+"Coinbase confirms exploit on Christmas, says user funds safe"
 ]
 ]
 }
