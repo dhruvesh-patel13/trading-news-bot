@@ -4,10 +4,12 @@
 "108562173": 1798025512.515657,
 "108564684": 1797866673.96437,
 "108564695": 1797956278.966687,
+"108565275": 1798192942.600434,
 "108565871": 1798167100.321751,
 "108565960": 1798167100.321751,
 "108566526": 1797979347.909915,
 "108566681": 1797904116.675504,
+"108566885": 1798192942.600434,
 "108567244": 1797956278.966687,
 "108567367": 1797979347.909915,
 "108567521": 1797956278.966687,
@@ -33,7 +35,6 @@
 "108572301": 1797866673.96437,
 "108572312": 1797959888.22298,
 "108572731": 1798191137.77929,
-"108572794": 1797846392.850781,
 "108572810": 1797899978.562774,
 "108572830": 1798094780.377348,
 "108572938": 1797868310.670771,
@@ -203,6 +204,7 @@
 "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks": 1798131790.030378,
 "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review": 1798020086.674901,
 "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows": 1797848270.186724,
+"https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds": 1798192942.600434,
 "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows": 1797933727.03327,
 "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797894558.192948,
 "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support": 1797866673.96437,
@@ -329,6 +331,10 @@
 [
 1798180344.777006,
 "China stocks head for worst week in two months as tighter US chip curbs hit sentiment"
+],
+[
+1798192942.600434,
+"Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
 ]
 ]
 }
