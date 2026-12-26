@@ -39,7 +39,6 @@
 "108573234": 1798032726.618984,
 "108574488": 1798010490.831534,
 "108574517": 1798167100.321751,
-"108574591": 1797921096.413179,
 "108574726": 1797963511.849958,
 "108575005": 1797953574.660688,
 "108575208": 1798002876.089829,
@@ -145,6 +144,7 @@
 "108577429": 1798180344.777006,
 "108577430": 1798180344.777006,
 "108577463": 1798217294.481639,
+"108577483": 1798267787.568369,
 "WP-MKTW-0003041256": 1797956278.966687,
 "WP-MKTW-0003055784": 1797956278.966687,
 "WP-MKTW-0003509216": 1797956278.966687,
@@ -230,7 +230,6 @@
 "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/": 1797968463.143534,
 "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/": 1798129986.985025,
 "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/": 1798137202.82832,
-"https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/": 1797921096.413179,
 "https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/": 1797922895.161867,
 "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/": 1797926495.587671,
 "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": 1797931921.63173,
@@ -247,10 +246,6 @@
 "https://investinglive.com/news/what-are-the-main-events-for-today-110/": 1797931921.63173
 },
 "titles": [
-[
-1798180344.777006,
-"China stocks head for worst week in two months as tighter US chip curbs hit sentiment"
-],
 [
 1798192942.600434,
 "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
