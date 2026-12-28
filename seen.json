@@ -110,6 +110,7 @@
 "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade": 1798409080.440085,
 "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798425685.055486,
 "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798242686.174577,
+"https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high": 1798434423.210721,
 "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": 1798409080.440085,
 "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": 1798094780.377348,
 "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals": 1798409080.440085,
@@ -156,6 +157,10 @@
 [
 1798429521.6979,
 "Bitcoin slips to $48.5K as Christmas rally loses steam again"
+],
+[
+1798434423.210721,
+"No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
 ]
 ]
 }
