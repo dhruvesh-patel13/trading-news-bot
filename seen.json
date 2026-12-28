@@ -109,7 +109,9 @@
 "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds": 1798192942.600434,
 "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798215488.739322,
 "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798489380.353912,
+"https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798494086.329022,
 "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses": 1798191137.77929,
+"https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
 "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798207386.08432,
 "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798423398.200345,
@@ -178,6 +180,10 @@
 [
 1798434423.210721,
 "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
+],
+[
+1798494086.329022,
+"Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
 ]
 ]
 }
