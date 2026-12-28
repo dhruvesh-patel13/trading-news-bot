@@ -99,6 +99,7 @@
 "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises": 1798423398.200345,
 "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks": 1798131790.030378,
 "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review": 1798372795.3393,
+"https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1798429521.6979,
 "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds": 1798192942.600434,
 "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798215488.739322,
 "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses": 1798191137.77929,
@@ -150,6 +151,10 @@
 [
 1798423398.200345,
 "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest"
+],
+[
+1798429521.6979,
+"Bitcoin slips to $48.5K as Christmas rally loses steam again"
 ]
 ]
 }
