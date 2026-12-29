@@ -101,6 +101,7 @@
 "108578730": 1798563416.022373,
 "108578740": 1798565256.213883,
 "108578744": 1798561574.220232,
+"108578747": 1798581605.613594,
 "108578749": 1798561574.220232,
 "108578779": 1798565256.213883,
 "108578784": 1798574360.284134,
@@ -137,6 +138,7 @@
 "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509409.163873,
 "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798572551.22932,
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
+"https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581605.613594,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
 "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798521261.705956,
 "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567070.511236,
@@ -205,10 +207,6 @@
 "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/": 1798423398.200345
 },
 "titles": [
-[
-1798494086.329022,
-"Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
-],
 [
 1798543017.520282,
 "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
