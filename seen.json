@@ -2,12 +2,10 @@
 "ids": {
 "108559930": 1798489380.353912,
 "108562173": 1798372795.3393,
-"108565275": 1798192942.600434,
 "108565871": 1798513849.025171,
 "108565960": 1798513849.025171,
 "108566526": 1798327439.059245,
 "108566681": 1798255626.755794,
-"108566885": 1798192942.600434,
 "108567244": 1798311393.374385,
 "108567367": 1798327439.059245,
 "108567521": 1798311393.374385,
@@ -32,7 +30,7 @@
 "108572314": 1798489380.353912,
 "108572389": 1798303020.726588,
 "108572465": 1798489380.353912,
-"108572794": 1798194747.248257,
+"108572731": 1798543017.520282,
 "108572810": 1798248978.786805,
 "108572938": 1798217294.481639,
 "108573234": 1798409080.440085,
@@ -48,12 +46,14 @@
 "108576276": 1798489380.353912,
 "108576384": 1798409080.440085,
 "108576668": 1798265992.532711,
+"108576827": 1798543017.520282,
 "108576933": 1798394264.635729,
 "108577009": 1798423398.200345,
 "108577023": 1798491194.89779,
 "108577143": 1798262362.60052,
 "108577286": 1798203763.01903,
 "108577288": 1798489380.353912,
+"108577399": 1798543017.520282,
 "108577418": 1798303020.726588,
 "108577463": 1798217294.481639,
 "108577483": 1798267787.568369,
@@ -71,6 +71,7 @@
 "108577597": 1798489380.353912,
 "108577629": 1798489380.353912,
 "108577639": 1798489380.353912,
+"108577688": 1798543017.520282,
 "108577703": 1798489380.353912,
 "108577704": 1798489380.353912,
 "108577717": 1798489380.353912,
@@ -98,6 +99,7 @@
 "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798222812.374806,
 "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026": 1798394264.635729,
 "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423398.200345,
+"https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026": 1798543017.520282,
 "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798303020.726588,
 "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas": 1798372795.3393,
 "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade": 1798489380.353912,
@@ -107,8 +109,8 @@
 "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks": 1798489380.353912,
 "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises": 1798423398.200345,
 "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review": 1798372795.3393,
+"https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts": 1798543017.520282,
 "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1798429521.6979,
-"https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds": 1798192942.600434,
 "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798215488.739322,
 "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798489380.353912,
 "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798494086.329022,
@@ -131,6 +133,7 @@
 "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": 1798409080.440085,
 "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals": 1798409080.440085,
 "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group": 1798372795.3393,
+"https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes": 1798543017.520282,
 "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027": 1798489380.353912,
 "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase": 1798489380.353912,
 "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes": 1798409080.440085,
@@ -178,6 +181,10 @@
 [
 1798494086.329022,
 "Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
+],
+[
+1798543017.520282,
+"Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
 ]
 ]
 }
