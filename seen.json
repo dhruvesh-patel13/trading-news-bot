@@ -134,6 +134,7 @@
 "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798489380.353912,
 "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798494086.329022,
 "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509409.163873,
+"https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798572551.22932,
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
 "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798521261.705956,
@@ -213,6 +214,10 @@
 [
 1798567070.511236,
 "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack"
+],
+[
+1798572551.22932,
+"Argentina rules out crypto payments for citizenship amid economic recession"
 ]
 ]
 }
