@@ -159,9 +159,12 @@
 "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": 1798409080.440085,
 "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals": 1798409080.440085,
 "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group": 1798372795.3393,
+"https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798583424.117008,
 "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes": 1798543017.520282,
+"https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798583424.117008,
 "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027": 1798489380.353912,
 "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers": 1798561574.220232,
+"https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798583424.117008,
 "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase": 1798489380.353912,
 "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes": 1798409080.440085,
 "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax": 1798489380.353912,
@@ -178,6 +181,7 @@
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/": 1798329251.557244,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/": 1798423398.200345,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/": 1798495888.775938,
+"https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/": 1798583424.117008,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/": 1798521261.705956,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/": 1798489380.353912,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/": 1798349356.58282,
@@ -218,6 +222,10 @@
 [
 1798572551.22932,
 "Argentina rules out crypto payments for citizenship amid economic recession"
+],
+[
+1798583424.117008,
+"Solana lender Save to shut down after exploit, citing AI security risks"
 ]
 ]
 }
