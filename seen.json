@@ -117,6 +117,7 @@
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
 "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798207386.08432,
+"https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798521261.705956,
 "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798423398.200345,
 "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases": 1798489380.353912,
 "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade": 1798409080.440085,
@@ -146,6 +147,7 @@
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/": 1798329251.557244,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/": 1798423398.200345,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/": 1798495888.775938,
+"https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/": 1798521261.705956,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/": 1798489380.353912,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/": 1798349356.58282,
 "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/": 1798409080.440085,
@@ -173,10 +175,6 @@
 "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/": 1798423398.200345
 },
 "titles": [
-[
-1798434423.210721,
-"No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
-],
 [
 1798494086.329022,
 "Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
