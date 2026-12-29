@@ -135,6 +135,7 @@
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
 "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798521261.705956,
+"https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567070.511236,
 "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798423398.200345,
 "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases": 1798489380.353912,
 "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade": 1798409080.440085,
@@ -206,6 +207,10 @@
 [
 1798543017.520282,
 "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
+],
+[
+1798567070.511236,
+"Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack"
 ]
 ]
 }
