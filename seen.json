@@ -111,6 +111,7 @@
 "108578939": 1798605996.980137,
 "108578940": 1798605996.980137,
 "108578969": 1798613211.390144,
+"108578993": 1798618623.774937,
 "WP-MKTW-0003041256": 1798311393.374385,
 "WP-MKTW-0003055784": 1798311393.374385,
 "WP-MKTW-0003509216": 1798311393.374385,
@@ -155,6 +156,7 @@
 "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade": 1798409080.440085,
 "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base": 1798489380.353912,
 "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns": 1798577981.558172,
+"https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline": 1798618623.774937,
 "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798425685.055486,
 "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798489380.353912,
 "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day": 1798489380.353912,
@@ -203,6 +205,7 @@
 "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/": 1798316599.156236,
 "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/": 1798423398.200345,
 "https://investinglive.com/news/richmond-fed-december-composite-index-vs-3-prior/": 1798311393.374385,
+"https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/": 1798618623.774937,
 "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/": 1798372795.3393,
 "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/": 1798450811.707842,
 "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/": 1798316599.156236,
@@ -211,6 +214,7 @@
 "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/": 1798489380.353912,
 "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/": 1798489380.353912,
 "https://investinglive.com/news/uk-december-nationwide-house-prices-0-4-vs-0-2-m-m-expected/": 1798614440.205758,
+"https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/": 1798618623.774937,
 "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/": 1798489380.353912,
 "https://investinglive.com/news/us-attack-on-cuba-more-of-a-headline-risk-than-a-macro-risk-for-now/": 1798450811.707842,
 "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/": 1798425685.055486,
@@ -241,6 +245,10 @@
 [
 1798605996.980137,
 "Coinbase confirms $87.5M loss from Christmas Day exploit"
+],
+[
+1798618623.774937,
+"Spain December preliminary CPI +3.5% vs +3.7% y/y expected"
 ]
 ]
 }
