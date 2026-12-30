@@ -6,7 +6,6 @@
 "108565871": 1798513849.025171,
 "108565960": 1798513849.025171,
 "108566526": 1798327439.059245,
-"108566681": 1798255626.755794,
 "108566885": 1798561574.220232,
 "108567244": 1798311393.374385,
 "108567367": 1798327439.059245,
@@ -17,7 +16,6 @@
 "108568445": 1798327439.059245,
 "108568989": 1798425685.055486,
 "108569818": 1798450811.707842,
-"108569821": 1798255626.755794,
 "108569921": 1798312975.047321,
 "108569997": 1798312975.047321,
 "108570346": 1798423398.200345,
@@ -34,7 +32,6 @@
 "108572465": 1798489380.353912,
 "108572731": 1798543017.520282,
 "108572794": 1798561574.220232,
-"108572810": 1798248978.786805,
 "108572938": 1798565256.213883,
 "108573234": 1798409080.440085,
 "108574517": 1798513849.025171,
@@ -43,7 +40,6 @@
 "108575208": 1798349356.58282,
 "108575233": 1798303020.726588,
 "108575237": 1798491194.89779,
-"108575848": 1798258729.527698,
 "108575929": 1798423398.200345,
 "108575940": 1798509409.163873,
 "108576218": 1798489380.353912,
@@ -93,6 +89,7 @@
 "108577991": 1798570550.429306,
 "108578003": 1798517667.723027,
 "108578022": 1798517667.723027,
+"108578025": 1798605996.980137,
 "108578051": 1798588888.34579,
 "108578083": 1798537637.233069,
 "108578126": 1798561574.220232,
@@ -108,6 +105,8 @@
 "108578784": 1798574360.284134,
 "108578891": 1798587083.18462,
 "108578921": 1798587083.18462,
+"108578939": 1798605996.980137,
+"108578940": 1798605996.980137,
 "WP-MKTW-0003041256": 1798311393.374385,
 "WP-MKTW-0003055784": 1798311393.374385,
 "WP-MKTW-0003509216": 1798311393.374385,
@@ -144,6 +143,7 @@
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581605.613594,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
+"https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605996.980137,
 "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798521261.705956,
 "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567070.511236,
 "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798423398.200345,
@@ -157,6 +157,7 @@
 "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve": 1798561574.220232,
 "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition": 1798537637.233069,
 "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card": 1798561574.220232,
+"https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798605996.980137,
 "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high": 1798434423.210721,
 "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027": 1798489380.353912,
 "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": 1798409080.440085,
@@ -186,6 +187,7 @@
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/": 1798495888.775938,
 "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/": 1798583424.117008,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/": 1798521261.705956,
+"https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/": 1798605996.980137,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/": 1798489380.353912,
 "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/": 1798349356.58282,
 "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/": 1798409080.440085,
@@ -229,6 +231,10 @@
 [
 1798583424.117008,
 "Solana lender Save to shut down after exploit, citing AI security risks"
+],
+[
+1798605996.980137,
+"Coinbase confirms $87.5M loss from Christmas Day exploit"
 ]
 ]
 }
