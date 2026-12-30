@@ -99,6 +99,7 @@
 "108578175": 1798561574.220232,
 "108578220": 1798561574.220232,
 "108578501": 1798561574.220232,
+"108578554": 1798625843.224195,
 "108578730": 1798563416.022373,
 "108578740": 1798565256.213883,
 "108578744": 1798561574.220232,
@@ -147,6 +148,7 @@
 "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798572551.22932,
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581605.613594,
+"https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit": 1798625843.224195,
 "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450811.707842,
 "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605996.980137,
 "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798521261.705956,
@@ -250,6 +252,10 @@
 [
 1798618623.774937,
 "Spain December preliminary CPI +3.5% vs +3.7% y/y expected"
+],
+[
+1798625843.224195,
+"Bittensor stops producing blocks amid suspected crypto exploit"
 ]
 ]
 }
