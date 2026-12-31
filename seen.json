@@ -58,6 +58,7 @@
 "108577023": 1798491194.89779,
 "108577288": 1798489380.353912,
 "108577399": 1798543017.520282,
+"108577470": 1798716503.222273,
 "108577500": 1798372524.258133,
 "108577503": 1798394264.635729,
 "108577512": 1798423398.200345,
@@ -107,6 +108,7 @@
 "108578779": 1798565256.213883,
 "108578784": 1798574360.284134,
 "108578809": 1798665224.872971,
+"108578822": 1798716503.222273,
 "108578854": 1798665224.872971,
 "108578890": 1798640955.085345,
 "108578891": 1798587083.18462,
@@ -122,6 +124,7 @@
 "108579096": 1798640955.085345,
 "108579120": 1798640955.085345,
 "108579132": 1798640955.085345,
+"108579154": 1798716503.222273,
 "108579158": 1798665224.872971,
 "108579163": 1798665224.872971,
 "108579177": 1798665224.872971,
@@ -135,6 +138,8 @@
 "108579403": 1798689028.505423,
 "108579406": 1798698162.270028,
 "108579438": 1798698162.270028,
+"108579453": 1798716503.222273,
+"108579486": 1798716503.222273,
 "WP-MKTW-0003041256": 1798674833.897967,
 "WP-MKTW-0003055784": 1798674833.897967,
 "WP-MKTW-0003509216": 1798674833.897967,
@@ -156,6 +161,7 @@
 "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798409080.440085,
 "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027": 1798629471.772949,
 "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions": 1798640955.085345,
+"https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return": 1798716503.222273,
 "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798683618.879215,
 "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play": 1798627648.068592,
 "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day": 1798534001.196595,
@@ -172,6 +178,7 @@
 "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509409.163873,
 "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798572551.22932,
 "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning": 1798698162.270028,
+"https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026": 1798716503.222273,
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581605.613594,
 "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack": 1798665224.872971,
@@ -270,10 +277,6 @@
 },
 "titles": [
 [
-1798625843.224195,
-"Bittensor stops producing blocks amid suspected crypto exploit"
-],
-[
 1798665224.872971,
 "Bittensor co-founder pledges to repay users after $39M hack"
 ],
@@ -296,6 +299,10 @@
 [
 1798689028.505423,
 "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
+],
+[
+1798716503.222273,
+"Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
 ]
 ]
 }
