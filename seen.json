@@ -24,6 +24,7 @@
 "108570361": 1798489380.353912,
 "108570549": 1798665224.872971,
 "108570591": 1798729350.179442,
+"108570716": 1798829344.168356,
 "108570845": 1798800837.994281,
 "108571688": 1798513849.025171,
 "108572314": 1798489380.353912,
@@ -123,6 +124,7 @@
 "108579317": 1798729350.179442,
 "108579341": 1798741599.270859,
 "108579352": 1798674833.897967,
+"108579395": 1798829344.168356,
 "108579396": 1798681516.069103,
 "108579401": 1798680219.814964,
 "108579403": 1798689028.505423,
@@ -144,12 +146,14 @@
 "108579628": 1798737981.026631,
 "108579664": 1798743402.816131,
 "108579672": 1798745206.819464,
+"108579728": 1798829344.168356,
 "108579731": 1798754231.777048,
 "108579739": 1798750619.637645,
 "108579758": 1798754231.777048,
 "108579775": 1798757831.775568,
 "108579801": 1798761440.317202,
 "108579836": 1798800837.994281,
+"108579848": 1798829344.168356,
 "WP-MKTW-0003041256": 1798674833.897967,
 "WP-MKTW-0003055784": 1798674833.897967,
 "WP-MKTW-0003509216": 1798674833.897967,
@@ -161,11 +165,13 @@
 "WP-MKTW-0004179843": 1798674833.897967,
 "WP-MKTW-0004255367": 1798674833.897967,
 "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798491194.89779,
+"https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry": 1798829344.168356,
 "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026": 1798543017.520282,
 "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798741599.270859,
 "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade": 1798489380.353912,
 "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo": 1798561574.220232,
 "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027": 1798629471.772949,
+"https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798829344.168356,
 "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions": 1798640955.085345,
 "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return": 1798716503.222273,
 "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session": 1798739787.814654,
@@ -176,12 +182,14 @@
 "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks": 1798489380.353912,
 "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes": 1798665224.872971,
 "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts": 1798543017.520282,
+"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks": 1798829344.168356,
 "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798489380.353912,
 "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january": 1798587083.18462,
 "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798494086.329022,
 "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509409.163873,
 "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798572551.22932,
 "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning": 1798698162.270028,
+"https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798829344.168356,
 "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026": 1798716503.222273,
 "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798494086.329022,
 "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581605.613594,
@@ -209,6 +217,7 @@
 "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027": 1798489380.353912,
 "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798583424.117008,
 "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes": 1798543017.520282,
+"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798829344.168356,
 "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin": 1798640955.085345,
 "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798583424.117008,
 "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027": 1798489380.353912,
@@ -259,18 +268,6 @@
 "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/": 1798748837.186377
 },
 "titles": [
-[
-1798716503.222273,
-"Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
-],
-[
-1798723304.529616,
-"Copper prices surge as Trump puts 15% tariff on refined product"
-],
-[
-1798735760.957225,
-"Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up"
-],
 [
 1798748837.186377,
 "US yields surge in 2026 as the Fed/Markets gets it wrong"
